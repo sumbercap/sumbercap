@@ -1,0 +1,5 @@
+{
+  "caniuse-lite": "Data berlisensi CC-BY-4.0. Rantai apify > crawlee > got-scraping > header-generator > browserslist. Hanya ada di Actor Apify, tidak ikut paket npm sumbercap.",
+  "map-stream": "Registri tidak mengisi kolom lisensi. Rantai apify > @apify/ps-tree > event-stream. Hanya di Actor Apify.",
+  "pause-stream": "Registri menulis ['MIT','Apache2'] (bukan SPDX). Rantai apify > @apify/ps-tree > event-stream. Hanya di Actor Apify."
+}

@@ -1,0 +1,26 @@
+{
+  "name": "sumbercap",
+  "version": "0.0.0",
+  "description": "Riset web untuk AI agent: cari, baca, bersihkan, susun, dengan sumber. / Web research for AI agents.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "bin": { "sumbercap": "./dist/cli/main.js" },
+  "exports": { ".": "./dist/core/index.js" },
+  "files": ["dist"],
+  "engines": { "node": ">=22.12" },
+  "publishConfig": { "access": "public", "provenance": true },
+  "dependencies": {
+    "@modelcontextprotocol/node": "2.1.2",
+    "@modelcontextprotocol/server": "2.4.0",
+    "@mozilla/readability": "0.6.0",
+    "commander": "15.1.0",
+    "gpt-tokenizer": "4.1.2",
+    "ipaddr.js": "2.5.0",
+    "linkedom": "0.18.15",
+    "p-limit": "7.3.3",
+    "robots-parser": "3.1.2",
+    "turndown": "7.2.5",
+    "undici": "7.30.2",
+    "zod": "4.6.7"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "SumberCap",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": { "version": "24" }
+  },
+  "hostRequirements": { "cpus": 2 },
+  "forwardPorts": [5678],
+  "portsAttributes": {
+    "5678": { "label": "n8n (uji lokal)", "onAutoForward": "notify" }
+  },
+  "postCreateCommand": "npm ci",
+  "customizations": { "vscode": { "extensions": ["vitest.explorer"] } }
+}
