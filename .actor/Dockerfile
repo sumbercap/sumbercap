@@ -2,7 +2,8 @@
 FROM apify/actor-node:24 AS builder
 COPY --chown=myuser:myuser package.json package-lock.json .npmrc tsconfig.base.json ./
 COPY --chown=myuser:myuser packages ./packages
-RUN npm ci --no-audit --no-fund \
+# NODE_ENV=production di image Apify membuat npm ci melewati devDependencies (tsc). --include=dev memaksanya terpasang.
+RUN npm ci --include=dev --no-audit --no-fund \
  && npm run build
 
 FROM apify/actor-node:24
