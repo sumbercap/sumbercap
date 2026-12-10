@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "name": "sumbercap",
+  "title": "SumberCap: web research for AI agents",
+  "description": "One call to search the web, read pages, clean them and return the most relevant chunks within a token budget, with sources.",
+  "version": "0.0",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "dockerfile": "./Dockerfile",
+  "readme": "../README.md",
+  "minMemoryMbytes": 256
+}

@@ -6,15 +6,17 @@
 
 **EN.** SumberCap is a free, open-source tool for AI agents and automation flows (n8n, Make): one call to search the web, read pages, clean them, select relevant chunks within a token budget, and return them with sources. The plan is two ways to run the same code: on your own machine (free) or as an Apify Actor (pay per use).
 
-## Yang belum ada / Not yet available
+## Status kode / Code status
 
-Belum ada kode yang bisa dijalankan. Dokumen ini akan diperbarui saat versi pertama (kerangka tipis) berjalan. Isi lengkap (pemasangan lima menit, contoh, batasan, kebijakan penggunaan) menyusul sebelum rilis.
+Kerangka tipis (G2) sudah ada: inti `research`, server MCP lewat stdio, CLI, dan pembungkus Actor Apify. Belum dirilis dan belum ada klaim performa. Panduan pemasangan lengkap menyusul sebelum rilis.
 
-There is no runnable code yet. This README will be updated when the first working skeleton exists. Full content (five-minute setup, examples, limits, usage policy) will follow before release.
+A thin skeleton (G2) exists: the `research` core, an MCP server over stdio, a CLI and an Apify Actor wrapper. Not released yet, and no performance claims are made. Full setup docs will follow before release.
 
 ## Dokumen proyek / Project documents
 
+- [`docs/g1-kontrak.md`](docs/g1-kontrak.md): kontrak masukan dan keluaran / input and output contract.
 - [`docs/keputusan-g3.md`](docs/keputusan-g3.md): dependensi terkunci dan aturan rantai pasokan / locked dependencies and supply-chain rules.
+- [`docs/g2-uji-manual.md`](docs/g2-uji-manual.md): panduan uji manual di Apify, n8n, dan Make / manual test guide.
 
 ## Pengembangan / Development
 
@@ -24,6 +26,7 @@ Disarankan memakai GitHub Codespaces (konfigurasi ada di `.devcontainer/`). Peri
 npm ci                 # pasang persis sesuai package-lock.json
 npm run audit:deps     # periksa umur rilis (>= 14 hari) dan lisensi seluruh dependensi
 npm run kunci          # memasang/memperbarui dependensi dengan batas umur 14 hari
+npm run check          # build, typecheck, uji, dan audit dependensi sekaligus
 ```
 
 ## Lisensi / License

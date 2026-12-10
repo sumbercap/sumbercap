@@ -2,12 +2,19 @@
   "name": "sumbercap-monorepo",
   "private": true,
   "type": "module",
-  "workspaces": ["packages/*"],
-  "engines": { "node": ">=22.12" },
+  "workspaces": [
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
   "scripts": {
     "kunci": "node scripts/kunci.mjs",
     "audit:deps": "node scripts/audit-lockfile.mjs",
-    "test": "vitest run --passWithNoTests"
+    "build": "npm run build -w sumbercap && npm run build -w sumbercap-apify-actor",
+    "typecheck": "npm run typecheck -w sumbercap -w sumbercap-apify-actor",
+    "test": "vitest run --passWithNoTests",
+    "check": "npm run build && npm run typecheck && npm test && npm run audit:deps"
   },
   "devDependencies": {
     "@types/node": "24.19.4",

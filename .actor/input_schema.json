@@ -1,0 +1,111 @@
+{
+  "title": "SumberCap: input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "query": {
+      "title": "Query",
+      "type": "string",
+      "description": "Pertanyaan atau kata kunci. Wajib bila 'URLs' kosong. / Question or keywords. Required when 'URLs' is empty.",
+      "editor": "textfield",
+      "prefill": "kenapa harga beras naik di Indonesia"
+    },
+    "urls": {
+      "title": "URLs",
+      "type": "array",
+      "description": "Baca halaman ini langsung (maksimal 5); pencarian dilewati dan key Tavily tidak diperlukan. / Read these pages directly (max 5); search is skipped and no Tavily key is needed.",
+      "editor": "stringList"
+    },
+    "tavily_api_key": {
+      "title": "Tavily API key",
+      "type": "string",
+      "description": "Key Tavily milik Anda (gratis tanpa kartu di tavily.com). Hanya diperlukan untuk mode pencarian. / Your own Tavily key. Only needed for search mode.",
+      "editor": "textfield",
+      "isSecret": true
+    },
+    "max_pages": {
+      "title": "Max pages",
+      "type": "integer",
+      "description": "Batas halaman dibaca, 1 sampai 5. Bawaan: 3, atau jumlah URLs bila diisi. / Pages to read, 1 to 5. Default: 3, or the number of URLs.",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "max_searches": {
+      "title": "Max searches",
+      "type": "integer",
+      "description": "1 atau 2. Angka 2 memungkinkan pindah penyedia saat gagal.",
+      "minimum": 1,
+      "maximum": 2,
+      "default": 1
+    },
+    "max_tokens_out": {
+      "title": "Max output tokens",
+      "type": "integer",
+      "description": "Perkiraan batas token keluaran. / Approximate output token budget.",
+      "minimum": 200,
+      "maximum": 20000,
+      "default": 3000
+    },
+    "timeout_ms": {
+      "title": "Timeout (ms)",
+      "type": "integer",
+      "description": "Batas waktu total satu panggilan. Pemanggilan lewat MCP menunggu paling lama 45 detik.",
+      "minimum": 3000,
+      "maximum": 45000,
+      "default": 20000
+    },
+    "provider": {
+      "title": "Search provider",
+      "type": "string",
+      "description": "Penyedia pencarian.",
+      "enum": [
+        "auto",
+        "tavily"
+      ],
+      "default": "auto",
+      "editor": "select"
+    },
+    "language": {
+      "title": "Language",
+      "type": "string",
+      "description": "Bahasa untuk penilaian relevansi.",
+      "enum": [
+        "auto",
+        "id",
+        "en"
+      ],
+      "default": "auto",
+      "editor": "select"
+    },
+    "include_domains": {
+      "title": "Include domains",
+      "type": "array",
+      "description": "Hanya hasil dari domain ini.",
+      "editor": "stringList"
+    },
+    "exclude_domains": {
+      "title": "Exclude domains",
+      "type": "array",
+      "description": "Buang hasil dari domain ini.",
+      "editor": "stringList"
+    },
+    "output": {
+      "title": "Output format",
+      "type": "string",
+      "description": "chunks = potongan dengan skor; markdown = teks gabungan per halaman.",
+      "enum": [
+        "chunks",
+        "markdown"
+      ],
+      "default": "chunks",
+      "editor": "select"
+    },
+    "previous_hash": {
+      "title": "Previous content hash",
+      "type": "string",
+      "description": "content_hash dari panggilan sebelumnya untuk mengisi 'changed' (satu halaman saja).",
+      "editor": "textfield"
+    }
+  },
+  "required": []
+}
