@@ -1,0 +1,228 @@
+{
+ "versi": "holdout-v0",
+ "catatan": "Ditulis SETELAH penyetelan pada questions.json. Tidak boleh dipakai untuk menyetel apa pun; dipakai untuk memeriksa apakah perbaikan berlaku umum.",
+ "pertanyaan": [
+  {
+   "id": "h01",
+   "bahasa": "id",
+   "pertanyaan": "Apa ibu kota provinsi Bali?",
+   "halaman": [
+    "id-bali"
+   ],
+   "harus_memuat": [
+    "Denpasar"
+   ]
+  },
+  {
+   "id": "h02",
+   "bahasa": "id",
+   "pertanyaan": "Sumatra adalah pulau terbesar ke berapa di dunia?",
+   "halaman": [
+    "id-sumatra"
+   ],
+   "harus_memuat": [
+    "keenam"
+   ]
+  },
+  {
+   "id": "h03",
+   "bahasa": "id",
+   "pertanyaan": "Pulau Kalimantan dibagi di antara negara mana saja selain Indonesia?",
+   "halaman": [
+    "id-kalimantan"
+   ],
+   "harus_memuat": [
+    "Brunei",
+    "Malaysia"
+   ]
+  },
+  {
+   "id": "h04",
+   "bahasa": "id",
+   "pertanyaan": "Candi Prambanan didedikasikan untuk dewa apa?",
+   "halaman": [
+    "id-candi-prambanan"
+   ],
+   "harus_memuat": [
+    "Siwa"
+   ]
+  },
+  {
+   "id": "h05",
+   "bahasa": "id",
+   "pertanyaan": "Rendang berasal dari suku apa?",
+   "halaman": [
+    "id-rendang"
+   ],
+   "harus_memuat": [
+    "Minangkabau"
+   ]
+  },
+  {
+   "id": "h06",
+   "bahasa": "id",
+   "pertanyaan": "Pada tahun berapa UNESCO menetapkan batik sebagai warisan budaya?",
+   "halaman": [
+    "id-batik"
+   ],
+   "harus_memuat": [
+    "2009"
+   ]
+  },
+  {
+   "id": "h07",
+   "bahasa": "id",
+   "pertanyaan": "Soekarno lahir di kota mana?",
+   "halaman": [
+    "id-soekarno"
+   ],
+   "harus_memuat": [
+    "Surabaya"
+   ]
+  },
+  {
+   "id": "h08",
+   "bahasa": "id",
+   "pertanyaan": "Mohammad Hatta lahir di kota mana?",
+   "halaman": [
+    "id-mohammad-hatta"
+   ],
+   "harus_memuat": [
+    "Bukittinggi"
+   ]
+  },
+  {
+   "id": "h09",
+   "bahasa": "id",
+   "pertanyaan": "Soeharto adalah presiden Indonesia yang ke berapa?",
+   "halaman": [
+    "id-soeharto"
+   ],
+   "harus_memuat": [
+    "kedua"
+   ]
+  },
+  {
+   "id": "h10",
+   "bahasa": "id",
+   "pertanyaan": "Apa julukan kota Surabaya?",
+   "halaman": [
+    "id-surabaya"
+   ],
+   "harus_memuat": [
+    "Kota Pahlawan"
+   ]
+  },
+  {
+   "id": "h11",
+   "bahasa": "en",
+   "pertanyaan": "Where was Alan Turing born?",
+   "halaman": [
+    "en-alan-turing"
+   ],
+   "harus_memuat": [
+    "Maida Vale"
+   ]
+  },
+  {
+   "id": "h12",
+   "bahasa": "en",
+   "pertanyaan": "In what year did Einstein receive the Nobel Prize in Physics?",
+   "halaman": [
+    "en-albert-einstein"
+   ],
+   "harus_memuat": [
+    "1921"
+   ]
+  },
+  {
+   "id": "h13",
+   "bahasa": "en",
+   "pertanyaan": "What book did Isaac Newton publish in 1687?",
+   "halaman": [
+    "en-isaac-newton"
+   ],
+   "harus_memuat": [
+    "Principia"
+   ]
+  },
+  {
+   "id": "h14",
+   "bahasa": "en",
+   "pertanyaan": "In which two fields did Marie Curie win Nobel Prizes?",
+   "halaman": [
+    "en-marie-curie"
+   ],
+   "harus_memuat": [
+    "Physics",
+    "Chemistry"
+   ]
+  },
+  {
+   "id": "h15",
+   "bahasa": "en",
+   "pertanyaan": "Who created the Linux kernel?",
+   "halaman": [
+    "en-linux"
+   ],
+   "harus_memuat": [
+    "Linus Torvalds"
+   ]
+  },
+  {
+   "id": "h16",
+   "bahasa": "en",
+   "pertanyaan": "Who created JavaScript?",
+   "halaman": [
+    "en-javascript"
+   ],
+   "harus_memuat": [
+    "Brendan Eich"
+   ]
+  },
+  {
+   "id": "h17",
+   "bahasa": "en",
+   "pertanyaan": "Who originally created Node.js?",
+   "halaman": [
+    "en-node-js"
+   ],
+   "harus_memuat": [
+    "Ryan Dahl"
+   ]
+  },
+  {
+   "id": "h18",
+   "bahasa": "en",
+   "pertanyaan": "Who invented the World Wide Web?",
+   "halaman": [
+    "en-world-wide-web"
+   ],
+   "harus_memuat": [
+    "Tim Berners-Lee"
+   ]
+  },
+  {
+   "id": "h19",
+   "bahasa": "en",
+   "pertanyaan": "Which dynasty built most of the existing Great Wall of China?",
+   "halaman": [
+    "en-great-wall-of-china"
+   ],
+   "harus_memuat": [
+    "Ming"
+   ]
+  },
+  {
+   "id": "h20",
+   "bahasa": "en",
+   "pertanyaan": "Which institution is the MIT License named after?",
+   "halaman": [
+    "en-mit-license"
+   ],
+   "harus_memuat": [
+    "Massachusetts Institute of Technology"
+   ]
+  }
+ ]
+}

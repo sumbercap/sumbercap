@@ -8,5 +8,5 @@
   "input": "./input_schema.json",
   "dockerfile": "./Dockerfile",
   "readme": "../README.md",
-  "minMemoryMbytes": 256
+  "minMemoryMbytes": 512
 }

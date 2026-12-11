@@ -33,3 +33,50 @@ export function detectLanguage(text: string): "id" | "en" | null {
   if (id + en < 8) return null;
   return id > en ? "id" : "en";
 }
+
+const LINK = /\[([^\]]*)\]\((?:[^()]|\([^()]*\))*\)/g;
+/** Mengganti tautan markdown `[teks](url)` dengan teksnya saja. */
+export function stripLinks(text: string): string {
+  return text.replace(LINK, "$1");
+}
+
+/** Menebak bahasa query dari kata umum khas masing-masing bahasa. Seri jatuh ke Inggris. */
+export function guessLanguage(query: string): "id" | "en" {
+  let id = 0, en = 0;
+  for (const w of tokenize(query)) {
+    if (STOP_ID.has(w) && !STOP_EN.has(w)) id++;
+    else if (STOP_EN.has(w) && !STOP_ID.has(w)) en++;
+  }
+  return id > en ? "id" : "en";
+}
+
+const PREFIX_ID = ["memper", "member", "mempe", "menge", "meng", "meny", "mem", "men", "me", "peng", "peny", "pem", "pen", "per", "pe", "ber", "ter", "di", "ke", "se"];
+const SUFFIX_ID = ["kan", "nya", "lah", "kah", "an"];
+
+/** Stemming Indonesia sangat ringan: dua awalan lalu satu akhiran, tanpa kamus. Sama untuk query dan dokumen sehingga konsisten. */
+export function stemId(w: string): string {
+  let s = w;
+  for (let pass = 0; pass < 2; pass++) {
+    const p = PREFIX_ID.find((x) => s.startsWith(x) && s.length - x.length >= 4);
+    if (!p) break;
+    s = s.slice(p.length);
+  }
+  const f = SUFFIX_ID.find((x) => s.endsWith(x) && s.length - x.length >= 4);
+  return f ? s.slice(0, -f.length) : s;
+}
+
+/** Stemming Inggris sangat ringan: satu akhiran umum lalu 'e' penutup. */
+export function stemEn(w: string): string {
+  if (w.length <= 3) return w;
+  let s = w;
+  const f = ["ing", "ed", "ly", "es", "s"].find((x) => s.endsWith(x) && s.length - x.length >= 3);
+  if (f) s = s.slice(0, -f.length);
+  if (s.length > 4 && s.endsWith("e")) s = s.slice(0, -1);
+  return s;
+}
+
+const IMAGE = /!\[[^\]]*\]\((?:[^()]|\([^()]*\))*\)/g;
+/** Membuang gambar dan mengubah tautan menjadi teks biasa, tanpa menyentuh blok kode. Alamat sumber halaman tetap ada di hasil. */
+export function linksToText(md: string): string {
+  return md.split(/(```[\s\S]*?```|`[^`\n]+`)/g).map((part, i) => (i % 2 === 1 ? part : stripLinks(part.replace(IMAGE, "")))).join("");
+}

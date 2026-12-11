@@ -14,7 +14,10 @@
     "build": "npm run build -w sumbercap && npm run build -w sumbercap-apify-actor",
     "typecheck": "npm run typecheck -w sumbercap -w sumbercap-apify-actor",
     "test": "vitest run --passWithNoTests",
-    "check": "npm run build && npm run typecheck && npm test && npm run audit:deps"
+    "check": "npm run build && npm run typecheck && npm test && npm run audit:deps",
+    "korpus:ambil": "npm run build && node bench/harness/ambil-korpus.mjs",
+    "korpus:ukur": "npm run build && node bench/harness/ukur-korpus.mjs",
+    "korpus:semua": "npm run korpus:ukur && npm run korpus:ukur -- --pertanyaan=questions-holdout"
   },
   "devDependencies": {
     "@types/node": "24.19.4",

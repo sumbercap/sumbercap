@@ -6,3 +6,4 @@ dist/
 *.log
 storage/
 .vitest-cache/
+bench/corpus/snapshot/

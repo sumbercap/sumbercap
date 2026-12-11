@@ -1,0 +1,449 @@
+{
+ "tanggal": "2026-12-10",
+ "anggaran": [
+  500,
+  1000,
+  3000
+ ],
+ "perBahasa": {
+  "id": {
+   "halaman": 50,
+   "diambil": 50,
+   "ekstraksi_ok": 50,
+   "median_token_halaman": 25897,
+   "median_ms": 306,
+   "bahasa_terdeteksi_cocok": 50,
+   "median_persen_token_rujukan": 0,
+   "halaman_rujukan_lebih_20persen": 18
+  },
+  "en": {
+   "halaman": 50,
+   "diambil": 50,
+   "ekstraksi_ok": 50,
+   "median_token_halaman": 32046,
+   "median_ms": 511,
+   "bahasa_terdeteksi_cocok": 50,
+   "median_persen_token_rujukan": 45,
+   "halaman_rujukan_lebih_20persen": 29
+  }
+ },
+ "ringkasTanya": {
+  "500": {
+   "id": "5/10",
+   "en": "4/10",
+   "semua": "9/20"
+  },
+  "1000": {
+   "id": "8/10",
+   "en": "7/10",
+   "semua": "15/20"
+  },
+  "3000": {
+   "id": "9/10",
+   "en": "9/10",
+   "semua": "18/20"
+  }
+ },
+ "hasilTanya": [
+  {
+   "id": "q01",
+   "bahasa": "id",
+   "status": "valid",
+   "token_halaman": 20435,
+   "per_anggaran": {
+    "500": {
+     "kena": false,
+     "token": 435
+    },
+    "1000": {
+     "kena": false,
+     "token": 957
+    },
+    "3000": {
+     "kena": false,
+     "token": 2961
+    }
+   }
+  },
+  {
+   "id": "q02",
+   "bahasa": "id",
+   "status": "valid",
+   "token_halaman": 44543,
+   "per_anggaran": {
+    "500": {
+     "kena": true,
+     "token": 484
+    },
+    "1000": {
+     "kena": true,
+     "token": 995
+    },
+    "3000": {
+     "kena": true,
+     "token": 2992
+    }
+   }
+  },
+  {
+   "id": "q03",
+   "bahasa": "id",
+   "status": "valid",
+   "token_halaman": 18271,
+   "per_anggaran": {
+    "500": {
+     "kena": false,
+     "token": 435
+    },
+    "1000": {
+     "kena": true,
+     "token": 987
+    },
+    "3000": {
+     "kena": true,
+     "token": 2945
+    }
+   }
+  },
+  {
+   "id": "q04",
+   "bahasa": "id",
+   "status": "valid",
+   "token_halaman": 7042,
+   "per_anggaran": {
+    "500": {
+     "kena": true,
+     "token": 490
+    },
+    "1000": {
+     "kena": true,
+     "token": 965
+    },
+    "3000": {
+     "kena": true,
+     "token": 2983
+    }
+   }
+  },
+  {
+   "id": "q05",
+   "bahasa": "id",
+   "status": "valid",
+   "token_halaman": 8310,
+   "per_anggaran": {
+    "500": {
+     "kena": false,
+     "token": 479
+    },
+    "1000": {
+     "kena": false,
+     "token": 988
+    },
+    "3000": {
+     "kena": true,
+     "token": 2973
+    }
+   }
+  },
+  {
+   "id": "q06",
+   "bahasa": "id",
+   "status": "valid",
+   "token_halaman": 53154,
+   "per_anggaran": {
+    "500": {
+     "kena": false,
+     "token": 485
+    },
+    "1000": {
+     "kena": true,
+     "token": 993
+    },
+    "3000": {
+     "kena": true,
+     "token": 2993
+    }
+   }
+  },
+  {
+   "id": "q07",
+   "bahasa": "id",
+   "status": "valid",
+   "token_halaman": 21606,
+   "per_anggaran": {
+    "500": {
+     "kena": false,
+     "token": 460
+    },
+    "1000": {
+     "kena": true,
+     "token": 992
+    },
+    "3000": {
+     "kena": true,
+     "token": 2964
+    }
+   }
+  },
+  {
+   "id": "q08",
+   "bahasa": "id",
+   "status": "valid",
+   "token_halaman": 40014,
+   "per_anggaran": {
+    "500": {
+     "kena": true,
+     "token": 498
+    },
+    "1000": {
+     "kena": true,
+     "token": 992
+    },
+    "3000": {
+     "kena": true,
+     "token": 2993
+    }
+   }
+  },
+  {
+   "id": "q09",
+   "bahasa": "id",
+   "status": "valid",
+   "token_halaman": 86104,
+   "per_anggaran": {
+    "500": {
+     "kena": true,
+     "token": 489
+    },
+    "1000": {
+     "kena": true,
+     "token": 991
+    },
+    "3000": {
+     "kena": true,
+     "token": 2992
+    }
+   }
+  },
+  {
+   "id": "q10",
+   "bahasa": "id",
+   "status": "valid",
+   "token_halaman": 41256,
+   "per_anggaran": {
+    "500": {
+     "kena": true,
+     "token": 485
+    },
+    "1000": {
+     "kena": true,
+     "token": 994
+    },
+    "3000": {
+     "kena": true,
+     "token": 3000
+    }
+   }
+  },
+  {
+   "id": "q11",
+   "bahasa": "en",
+   "status": "valid",
+   "token_halaman": 6871,
+   "per_anggaran": {
+    "500": {
+     "kena": false,
+     "token": 499
+    },
+    "1000": {
+     "kena": false,
+     "token": 983
+    },
+    "3000": {
+     "kena": false,
+     "token": 2988
+    }
+   }
+  },
+  {
+   "id": "q12",
+   "bahasa": "en",
+   "status": "valid",
+   "token_halaman": 277,
+   "per_anggaran": {
+    "500": {
+     "kena": true,
+     "token": 277
+    },
+    "1000": {
+     "kena": true,
+     "token": 277
+    },
+    "3000": {
+     "kena": true,
+     "token": 277
+    }
+   }
+  },
+  {
+   "id": "q13",
+   "bahasa": "en",
+   "status": "valid",
+   "token_halaman": 2007,
+   "per_anggaran": {
+    "500": {
+     "kena": true,
+     "token": 483
+    },
+    "1000": {
+     "kena": true,
+     "token": 837
+    },
+    "3000": {
+     "kena": true,
+     "token": 2007
+    }
+   }
+  },
+  {
+   "id": "q14",
+   "bahasa": "en",
+   "status": "valid",
+   "token_halaman": 8774,
+   "per_anggaran": {
+    "500": {
+     "kena": false,
+     "token": 464
+    },
+    "1000": {
+     "kena": true,
+     "token": 993
+    },
+    "3000": {
+     "kena": true,
+     "token": 2988
+    }
+   }
+  },
+  {
+   "id": "q15",
+   "bahasa": "en",
+   "status": "valid",
+   "token_halaman": 13890,
+   "per_anggaran": {
+    "500": {
+     "kena": true,
+     "token": 495
+    },
+    "1000": {
+     "kena": true,
+     "token": 970
+    },
+    "3000": {
+     "kena": true,
+     "token": 2943
+    }
+   }
+  },
+  {
+   "id": "q16",
+   "bahasa": "en",
+   "status": "valid",
+   "token_halaman": 6044,
+   "per_anggaran": {
+    "500": {
+     "kena": true,
+     "token": 473
+    },
+    "1000": {
+     "kena": true,
+     "token": 955
+    },
+    "3000": {
+     "kena": true,
+     "token": 2977
+    }
+   }
+  },
+  {
+   "id": "q17",
+   "bahasa": "en",
+   "status": "valid",
+   "token_halaman": 7777,
+   "per_anggaran": {
+    "500": {
+     "kena": false,
+     "token": 496
+    },
+    "1000": {
+     "kena": true,
+     "token": 982
+    },
+    "3000": {
+     "kena": true,
+     "token": 2997
+    }
+   }
+  },
+  {
+   "id": "q18",
+   "bahasa": "en",
+   "status": "valid",
+   "token_halaman": 44300,
+   "per_anggaran": {
+    "500": {
+     "kena": false,
+     "token": 478
+    },
+    "1000": {
+     "kena": false,
+     "token": 980
+    },
+    "3000": {
+     "kena": true,
+     "token": 2967
+    }
+   }
+  },
+  {
+   "id": "q19",
+   "bahasa": "en",
+   "status": "valid",
+   "token_halaman": 68401,
+   "per_anggaran": {
+    "500": {
+     "kena": false,
+     "token": 500
+    },
+    "1000": {
+     "kena": true,
+     "token": 999
+    },
+    "3000": {
+     "kena": true,
+     "token": 2989
+    }
+   }
+  },
+  {
+   "id": "q20",
+   "bahasa": "en",
+   "status": "valid",
+   "token_halaman": 43199,
+   "per_anggaran": {
+    "500": {
+     "kena": false,
+     "token": 476
+    },
+    "1000": {
+     "kena": false,
+     "token": 995
+    },
+    "3000": {
+     "kena": true,
+     "token": 3000
+    }
+   }
+  }
+ ]
+}

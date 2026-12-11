@@ -2,7 +2,7 @@ import { createHash } from "node:crypto";
 import { parseHTML } from "linkedom";
 import { Readability } from "@mozilla/readability";
 import TurndownService from "turndown";
-import { detectLanguage } from "./text.js";
+import { detectLanguage, linksToText } from "./text.js";
 
 export interface Extracted {
   title: string | null;
@@ -41,7 +41,14 @@ function plainLength(md: string): number {
   return md.replace(/[#>*_`\-|\s]/g, "").length;
 }
 
-export function extractPage(html: string, htmlLangFallback?: string): Extracted | null {
+export interface ExtractOptions {
+  /** Mempertahankan alamat tautan dan gambar di markdown. Bawaan: true. Mengubah tautan jadi teks menghemat sekitar 46% token pada korpus uji, tetapi gagal aturan keputusan (kalah 1 pertanyaan pada set baru, anggaran 1000); ditunda ke v1.1. */
+  keepLinks?: boolean;
+  langFallback?: string;
+}
+
+export function extractPage(html: string, opts: ExtractOptions = {}): Extracted | null {
+  const htmlLangFallback = opts.langFallback;
   const { document } = parseHTML(html);
   if (!document.documentElement) return null;
 
@@ -82,6 +89,7 @@ export function extractPage(html: string, htmlLangFallback?: string): Extracted 
       if (plainLength(markdown) >= 200) break;
     }
   }
+  if (opts.keepLinks === false) markdown = normalizeMarkdown(linksToText(markdown));
   if (plainLength(markdown) < 40) return null;
 
   const lang = /^[a-z]{2,3}$/.test(htmlLang) ? htmlLang : detectLanguage(markdown);

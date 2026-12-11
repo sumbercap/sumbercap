@@ -1,0 +1,606 @@
+{
+ "versi": "v0",
+ "catatan": "Korpus v0: ensiklopedia dan dokumentasi. Belum ada berita, forum, atau e-commerce; tambahkan sebelum klaim publik tentang halaman Indonesia umum.",
+ "halaman": [
+  {
+   "id": "id-indonesia",
+   "url": "https://id.wikipedia.org/wiki/Indonesia",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-jakarta",
+   "url": "https://id.wikipedia.org/wiki/Jakarta",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-pulau-jawa",
+   "url": "https://id.wikipedia.org/wiki/Pulau_Jawa",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-bali",
+   "url": "https://id.wikipedia.org/wiki/Bali",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-sumatra",
+   "url": "https://id.wikipedia.org/wiki/Sumatra",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-kalimantan",
+   "url": "https://id.wikipedia.org/wiki/Kalimantan",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-sulawesi",
+   "url": "https://id.wikipedia.org/wiki/Sulawesi",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-pancasila",
+   "url": "https://id.wikipedia.org/wiki/Pancasila",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-bahasa-indonesia",
+   "url": "https://id.wikipedia.org/wiki/Bahasa_Indonesia",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-candi-borobudur",
+   "url": "https://id.wikipedia.org/wiki/Candi_Borobudur",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-candi-prambanan",
+   "url": "https://id.wikipedia.org/wiki/Candi_Prambanan",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-gunung-bromo",
+   "url": "https://id.wikipedia.org/wiki/Gunung_Bromo",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-danau-toba",
+   "url": "https://id.wikipedia.org/wiki/Danau_Toba",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-biawak-komodo",
+   "url": "https://id.wikipedia.org/wiki/Biawak_komodo",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-beras",
+   "url": "https://id.wikipedia.org/wiki/Beras",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-padi",
+   "url": "https://id.wikipedia.org/wiki/Padi",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-majapahit",
+   "url": "https://id.wikipedia.org/wiki/Majapahit",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-sriwijaya",
+   "url": "https://id.wikipedia.org/wiki/Sriwijaya",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-proklamasi-kemerdekaan-indonesia",
+   "url": "https://id.wikipedia.org/wiki/Proklamasi_Kemerdekaan_Indonesia",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-soekarno",
+   "url": "https://id.wikipedia.org/wiki/Soekarno",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-mohammad-hatta",
+   "url": "https://id.wikipedia.org/wiki/Mohammad_Hatta",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-soeharto",
+   "url": "https://id.wikipedia.org/wiki/Soeharto",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-batik",
+   "url": "https://id.wikipedia.org/wiki/Batik",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-gamelan",
+   "url": "https://id.wikipedia.org/wiki/Gamelan",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-wayang",
+   "url": "https://id.wikipedia.org/wiki/Wayang",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-rendang",
+   "url": "https://id.wikipedia.org/wiki/Rendang",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-nasi-goreng",
+   "url": "https://id.wikipedia.org/wiki/Nasi_goreng",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-soto",
+   "url": "https://id.wikipedia.org/wiki/Soto",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-sate",
+   "url": "https://id.wikipedia.org/wiki/Sate",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-tempe",
+   "url": "https://id.wikipedia.org/wiki/Tempe",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-kopi",
+   "url": "https://id.wikipedia.org/wiki/Kopi",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-teh",
+   "url": "https://id.wikipedia.org/wiki/Teh",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-kelapa-sawit",
+   "url": "https://id.wikipedia.org/wiki/Kelapa_sawit",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-gempa-bumi",
+   "url": "https://id.wikipedia.org/wiki/Gempa_bumi",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-tsunami",
+   "url": "https://id.wikipedia.org/wiki/Tsunami",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-banjir",
+   "url": "https://id.wikipedia.org/wiki/Banjir",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-orangutan",
+   "url": "https://id.wikipedia.org/wiki/Orangutan",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-harimau-sumatera",
+   "url": "https://id.wikipedia.org/wiki/Harimau_sumatera",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-badak-jawa",
+   "url": "https://id.wikipedia.org/wiki/Badak_jawa",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-surabaya",
+   "url": "https://id.wikipedia.org/wiki/Surabaya",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-bandung",
+   "url": "https://id.wikipedia.org/wiki/Bandung",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-yogyakarta",
+   "url": "https://id.wikipedia.org/wiki/Yogyakarta",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-medan",
+   "url": "https://id.wikipedia.org/wiki/Medan",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-makassar",
+   "url": "https://id.wikipedia.org/wiki/Makassar",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-semarang",
+   "url": "https://id.wikipedia.org/wiki/Semarang",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-palembang",
+   "url": "https://id.wikipedia.org/wiki/Palembang",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-denpasar",
+   "url": "https://id.wikipedia.org/wiki/Denpasar",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-rupiah",
+   "url": "https://id.wikipedia.org/wiki/Rupiah",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-pemilihan-umum-di-indonesia",
+   "url": "https://id.wikipedia.org/wiki/Pemilihan_umum_di_Indonesia",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "id-perekonomian-indonesia",
+   "url": "https://id.wikipedia.org/wiki/Perekonomian_Indonesia",
+   "bahasa": "id",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-rice",
+   "url": "https://en.wikipedia.org/wiki/Rice",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-alan-turing",
+   "url": "https://en.wikipedia.org/wiki/Alan_Turing",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-python-programming-language",
+   "url": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-javascript",
+   "url": "https://en.wikipedia.org/wiki/JavaScript",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-typescript",
+   "url": "https://en.wikipedia.org/wiki/TypeScript",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-node-js",
+   "url": "https://en.wikipedia.org/wiki/Node.js",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-hypertext-transfer-protocol",
+   "url": "https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-web-crawler",
+   "url": "https://en.wikipedia.org/wiki/Web_crawler",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-robots-txt",
+   "url": "https://en.wikipedia.org/wiki/Robots.txt",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-search-engine",
+   "url": "https://en.wikipedia.org/wiki/Search_engine",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-artificial-intelligence",
+   "url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-machine-learning",
+   "url": "https://en.wikipedia.org/wiki/Machine_learning",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-large-language-model",
+   "url": "https://en.wikipedia.org/wiki/Large_language_model",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-open-source-software",
+   "url": "https://en.wikipedia.org/wiki/Open-source_software",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-mit-license",
+   "url": "https://en.wikipedia.org/wiki/MIT_License",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-apache-license",
+   "url": "https://en.wikipedia.org/wiki/Apache_License",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-git",
+   "url": "https://en.wikipedia.org/wiki/Git",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-linux",
+   "url": "https://en.wikipedia.org/wiki/Linux",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-internet",
+   "url": "https://en.wikipedia.org/wiki/Internet",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-world-wide-web",
+   "url": "https://en.wikipedia.org/wiki/World_Wide_Web",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-cloud-computing",
+   "url": "https://en.wikipedia.org/wiki/Cloud_computing",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-climate-change",
+   "url": "https://en.wikipedia.org/wiki/Climate_change",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-coffee",
+   "url": "https://en.wikipedia.org/wiki/Coffee",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-tea",
+   "url": "https://en.wikipedia.org/wiki/Tea",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-volcano",
+   "url": "https://en.wikipedia.org/wiki/Volcano",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-earthquake",
+   "url": "https://en.wikipedia.org/wiki/Earthquake",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-photosynthesis",
+   "url": "https://en.wikipedia.org/wiki/Photosynthesis",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-dna",
+   "url": "https://en.wikipedia.org/wiki/DNA",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-solar-system",
+   "url": "https://en.wikipedia.org/wiki/Solar_System",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-moon",
+   "url": "https://en.wikipedia.org/wiki/Moon",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-mount-everest",
+   "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-amazon-river",
+   "url": "https://en.wikipedia.org/wiki/Amazon_River",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-great-wall-of-china",
+   "url": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-roman-empire",
+   "url": "https://en.wikipedia.org/wiki/Roman_Empire",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-industrial-revolution",
+   "url": "https://en.wikipedia.org/wiki/Industrial_Revolution",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-renaissance",
+   "url": "https://en.wikipedia.org/wiki/Renaissance",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-albert-einstein",
+   "url": "https://en.wikipedia.org/wiki/Albert_Einstein",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-isaac-newton",
+   "url": "https://en.wikipedia.org/wiki/Isaac_Newton",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-marie-curie",
+   "url": "https://en.wikipedia.org/wiki/Marie_Curie",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-tsunami",
+   "url": "https://en.wikipedia.org/wiki/Tsunami",
+   "bahasa": "en",
+   "kategori": "ensiklopedia"
+  },
+  {
+   "id": "en-mdn-using-fetch",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch",
+   "bahasa": "en",
+   "kategori": "dokumentasi"
+  },
+  {
+   "id": "en-mdn-cors",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS",
+   "bahasa": "en",
+   "kategori": "dokumentasi"
+  },
+  {
+   "id": "en-mdn-http-overview",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview",
+   "bahasa": "en",
+   "kategori": "dokumentasi"
+  },
+  {
+   "id": "en-mdn-http-methods",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods",
+   "bahasa": "en",
+   "kategori": "dokumentasi"
+  },
+  {
+   "id": "en-python-json",
+   "url": "https://docs.python.org/3/library/json.html",
+   "bahasa": "en",
+   "kategori": "dokumentasi"
+  },
+  {
+   "id": "en-python-asyncio-task",
+   "url": "https://docs.python.org/3/library/asyncio-task.html",
+   "bahasa": "en",
+   "kategori": "dokumentasi"
+  },
+  {
+   "id": "en-python-tutorial-intro",
+   "url": "https://docs.python.org/3/tutorial/introduction.html",
+   "bahasa": "en",
+   "kategori": "dokumentasi"
+  },
+  {
+   "id": "en-rfc9309",
+   "url": "https://www.rfc-editor.org/rfc/rfc9309.html",
+   "bahasa": "en",
+   "kategori": "dokumentasi"
+  },
+  {
+   "id": "en-apache-license-2",
+   "url": "https://www.apache.org/licenses/LICENSE-2.0",
+   "bahasa": "en",
+   "kategori": "dokumentasi"
+  },
+  {
+   "id": "en-opensource-mit",
+   "url": "https://opensource.org/license/mit",
+   "bahasa": "en",
+   "kategori": "dokumentasi"
+  }
+ ]
+}

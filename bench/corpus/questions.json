@@ -1,0 +1,229 @@
+{
+ "versi": "v0",
+ "catatan": "Fakta acuan ditulis dari ingatan. Alat ukur memeriksa tiap fakta ada di halaman penuh; pertanyaan yang gagal ditandai 'tidak_valid' dan harus diperbaiki, bukan dihitung.",
+ "pertanyaan": [
+  {
+   "id": "q01",
+   "bahasa": "id",
+   "pertanyaan": "Siapa yang memproklamasikan kemerdekaan Indonesia dan kapan?",
+   "halaman": [
+    "id-proklamasi-kemerdekaan-indonesia"
+   ],
+   "harus_memuat": [
+    "17 Agustus 1945",
+    "Soekarno",
+    "Hatta"
+   ]
+  },
+  {
+   "id": "q02",
+   "bahasa": "id",
+   "pertanyaan": "Di kabupaten mana Candi Borobudur berada?",
+   "halaman": [
+    "id-candi-borobudur"
+   ],
+   "harus_memuat": [
+    "Magelang"
+   ]
+  },
+  {
+   "id": "q03",
+   "bahasa": "id",
+   "pertanyaan": "Danau Toba berada di provinsi apa?",
+   "halaman": [
+    "id-danau-toba"
+   ],
+   "harus_memuat": [
+    "Sumatera Utara"
+   ]
+  },
+  {
+   "id": "q04",
+   "bahasa": "id",
+   "pertanyaan": "Gunung Bromo berada di provinsi apa?",
+   "halaman": [
+    "id-gunung-bromo"
+   ],
+   "harus_memuat": [
+    "Jawa Timur"
+   ]
+  },
+  {
+   "id": "q05",
+   "bahasa": "id",
+   "pertanyaan": "Apa bunyi sila pertama Pancasila?",
+   "halaman": [
+    "id-pancasila"
+   ],
+   "harus_memuat": [
+    "Ketuhanan Yang Maha Esa"
+   ]
+  },
+  {
+   "id": "q06",
+   "bahasa": "id",
+   "pertanyaan": "Beras berasal dari tanaman apa?",
+   "halaman": [
+    "id-beras"
+   ],
+   "harus_memuat": [
+    "padi"
+   ]
+  },
+  {
+   "id": "q07",
+   "bahasa": "id",
+   "pertanyaan": "Selain Pulau Komodo, di pulau mana lagi biawak komodo hidup?",
+   "halaman": [
+    "id-biawak-komodo"
+   ],
+   "harus_memuat": [
+    "Rinca"
+   ]
+  },
+  {
+   "id": "q08",
+   "bahasa": "id",
+   "pertanyaan": "Bahasa Indonesia berasal dari rumpun bahasa apa?",
+   "halaman": [
+    "id-bahasa-indonesia"
+   ],
+   "harus_memuat": [
+    "Melayu"
+   ]
+  },
+  {
+   "id": "q09",
+   "bahasa": "id",
+   "pertanyaan": "Siapa mahapatih Majapahit yang terkenal dengan Sumpah Palapa?",
+   "halaman": [
+    "id-majapahit"
+   ],
+   "harus_memuat": [
+    "Gajah Mada"
+   ]
+  },
+  {
+   "id": "q10",
+   "bahasa": "id",
+   "pertanyaan": "Di kota mana pusat Kerajaan Sriwijaya?",
+   "halaman": [
+    "id-sriwijaya"
+   ],
+   "harus_memuat": [
+    "Palembang"
+   ]
+  },
+  {
+   "id": "q11",
+   "bahasa": "en",
+   "pertanyaan": "What is the minimum size of robots.txt a crawler must be able to parse?",
+   "halaman": [
+    "en-rfc9309"
+   ],
+   "harus_memuat": [
+    "500 kibibytes"
+   ]
+  },
+  {
+   "id": "q12",
+   "bahasa": "en",
+   "pertanyaan": "What must be included in all copies under the MIT license?",
+   "halaman": [
+    "en-opensource-mit"
+   ],
+   "harus_memuat": [
+    "copyright notice",
+    "included in all copies"
+   ]
+  },
+  {
+   "id": "q13",
+   "bahasa": "en",
+   "pertanyaan": "What must modified files carry under the Apache License 2.0?",
+   "halaman": [
+    "en-apache-license-2"
+   ],
+   "harus_memuat": [
+    "stating that You changed the files"
+   ]
+  },
+  {
+   "id": "q14",
+   "bahasa": "en",
+   "pertanyaan": "How do you serialize an object to a JSON formatted string in Python?",
+   "halaman": [
+    "en-python-json"
+   ],
+   "harus_memuat": [
+    "json.dumps"
+   ]
+  },
+  {
+   "id": "q15",
+   "bahasa": "en",
+   "pertanyaan": "Which function is the main entry point to run a coroutine in asyncio?",
+   "halaman": [
+    "en-python-asyncio-task"
+   ],
+   "harus_memuat": [
+    "asyncio.run"
+   ]
+  },
+  {
+   "id": "q16",
+   "bahasa": "en",
+   "pertanyaan": "Which method reads a fetch response body as JSON?",
+   "halaman": [
+    "en-mdn-using-fetch"
+   ],
+   "harus_memuat": [
+    "json()"
+   ]
+  },
+  {
+   "id": "q17",
+   "bahasa": "en",
+   "pertanyaan": "Which header lists the origins allowed to access a resource in CORS?",
+   "halaman": [
+    "en-mdn-cors"
+   ],
+   "harus_memuat": [
+    "Access-Control-Allow-Origin"
+   ]
+  },
+  {
+   "id": "q18",
+   "bahasa": "en",
+   "pertanyaan": "Which species of rice is most widely cultivated?",
+   "halaman": [
+    "en-rice"
+   ],
+   "harus_memuat": [
+    "Oryza sativa"
+   ]
+  },
+  {
+   "id": "q19",
+   "bahasa": "en",
+   "pertanyaan": "In what year did Alan Turing publish On Computable Numbers?",
+   "halaman": [
+    "en-alan-turing"
+   ],
+   "harus_memuat": [
+    "1936"
+   ]
+  },
+  {
+   "id": "q20",
+   "bahasa": "en",
+   "pertanyaan": "Who created the Python programming language?",
+   "halaman": [
+    "en-python-programming-language"
+   ],
+   "harus_memuat": [
+    "Guido van Rossum"
+   ]
+  }
+ ]
+}

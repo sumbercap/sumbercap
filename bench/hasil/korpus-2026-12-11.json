@@ -1,0 +1,1961 @@
+{
+ "tanggal": "2026-12-11",
+ "anggaran": [
+  500,
+  1000,
+  3000
+ ],
+ "perBahasa": {
+  "id": {
+   "halaman": 50,
+   "diambil": 50,
+   "ekstraksi_ok": 50,
+   "median_token_halaman": 25897,
+   "median_token_tanpa_rujukan": 21104,
+   "median_ms": 215,
+   "bahasa_terdeteksi_cocok": 50,
+   "median_persen_rujukan": 0,
+   "halaman_rujukan_lebih_20persen": 18,
+   "median_persen_token_url_tautan": 50
+  },
+  "en": {
+   "halaman": 50,
+   "diambil": 50,
+   "ekstraksi_ok": 50,
+   "median_token_halaman": 32046,
+   "median_token_tanpa_rujukan": 19340,
+   "median_ms": 323,
+   "bahasa_terdeteksi_cocok": 50,
+   "median_persen_rujukan": 45,
+   "halaman_rujukan_lebih_20persen": 29,
+   "median_persen_token_url_tautan": 47
+  }
+ },
+ "varian": [
+  {
+   "nama": "V0 dasar (perilaku lama)",
+   "hasil": [
+    {
+     "id": "q01",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 435
+      },
+      "1000": {
+       "kena": false,
+       "token": 957
+      },
+      "3000": {
+       "kena": false,
+       "token": 2961
+      }
+     }
+    },
+    {
+     "id": "q02",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 484
+      },
+      "1000": {
+       "kena": true,
+       "token": 995
+      },
+      "3000": {
+       "kena": true,
+       "token": 2992
+      }
+     }
+    },
+    {
+     "id": "q03",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 435
+      },
+      "1000": {
+       "kena": true,
+       "token": 987
+      },
+      "3000": {
+       "kena": true,
+       "token": 2945
+      }
+     }
+    },
+    {
+     "id": "q04",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 490
+      },
+      "1000": {
+       "kena": true,
+       "token": 965
+      },
+      "3000": {
+       "kena": true,
+       "token": 2983
+      }
+     }
+    },
+    {
+     "id": "q05",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 479
+      },
+      "1000": {
+       "kena": false,
+       "token": 988
+      },
+      "3000": {
+       "kena": true,
+       "token": 2973
+      }
+     }
+    },
+    {
+     "id": "q06",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 485
+      },
+      "1000": {
+       "kena": true,
+       "token": 993
+      },
+      "3000": {
+       "kena": true,
+       "token": 2993
+      }
+     }
+    },
+    {
+     "id": "q07",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 460
+      },
+      "1000": {
+       "kena": true,
+       "token": 992
+      },
+      "3000": {
+       "kena": true,
+       "token": 2964
+      }
+     }
+    },
+    {
+     "id": "q08",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 498
+      },
+      "1000": {
+       "kena": true,
+       "token": 992
+      },
+      "3000": {
+       "kena": true,
+       "token": 2993
+      }
+     }
+    },
+    {
+     "id": "q09",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 489
+      },
+      "1000": {
+       "kena": true,
+       "token": 991
+      },
+      "3000": {
+       "kena": true,
+       "token": 2992
+      }
+     }
+    },
+    {
+     "id": "q10",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 485
+      },
+      "1000": {
+       "kena": true,
+       "token": 994
+      },
+      "3000": {
+       "kena": true,
+       "token": 3000
+      }
+     }
+    },
+    {
+     "id": "q11",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 499
+      },
+      "1000": {
+       "kena": false,
+       "token": 983
+      },
+      "3000": {
+       "kena": false,
+       "token": 2988
+      }
+     }
+    },
+    {
+     "id": "q12",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 277
+      },
+      "1000": {
+       "kena": true,
+       "token": 277
+      },
+      "3000": {
+       "kena": true,
+       "token": 277
+      }
+     }
+    },
+    {
+     "id": "q13",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 483
+      },
+      "1000": {
+       "kena": true,
+       "token": 837
+      },
+      "3000": {
+       "kena": true,
+       "token": 2007
+      }
+     }
+    },
+    {
+     "id": "q14",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 464
+      },
+      "1000": {
+       "kena": true,
+       "token": 993
+      },
+      "3000": {
+       "kena": true,
+       "token": 2988
+      }
+     }
+    },
+    {
+     "id": "q15",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 495
+      },
+      "1000": {
+       "kena": true,
+       "token": 970
+      },
+      "3000": {
+       "kena": true,
+       "token": 2943
+      }
+     }
+    },
+    {
+     "id": "q16",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 473
+      },
+      "1000": {
+       "kena": true,
+       "token": 955
+      },
+      "3000": {
+       "kena": true,
+       "token": 2977
+      }
+     }
+    },
+    {
+     "id": "q17",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 496
+      },
+      "1000": {
+       "kena": true,
+       "token": 982
+      },
+      "3000": {
+       "kena": true,
+       "token": 2997
+      }
+     }
+    },
+    {
+     "id": "q18",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 478
+      },
+      "1000": {
+       "kena": false,
+       "token": 980
+      },
+      "3000": {
+       "kena": true,
+       "token": 2967
+      }
+     }
+    },
+    {
+     "id": "q19",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 500
+      },
+      "1000": {
+       "kena": true,
+       "token": 999
+      },
+      "3000": {
+       "kena": true,
+       "token": 2989
+      }
+     }
+    },
+    {
+     "id": "q20",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 476
+      },
+      "1000": {
+       "kena": false,
+       "token": 995
+      },
+      "3000": {
+       "kena": true,
+       "token": 3000
+      }
+     }
+    }
+   ]
+  },
+  {
+   "nama": "V1 + judul bersih",
+   "hasil": [
+    {
+     "id": "q01",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 435
+      },
+      "1000": {
+       "kena": false,
+       "token": 957
+      },
+      "3000": {
+       "kena": false,
+       "token": 2961
+      }
+     }
+    },
+    {
+     "id": "q02",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 484
+      },
+      "1000": {
+       "kena": true,
+       "token": 995
+      },
+      "3000": {
+       "kena": true,
+       "token": 2992
+      }
+     }
+    },
+    {
+     "id": "q03",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 435
+      },
+      "1000": {
+       "kena": true,
+       "token": 987
+      },
+      "3000": {
+       "kena": true,
+       "token": 2945
+      }
+     }
+    },
+    {
+     "id": "q04",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 490
+      },
+      "1000": {
+       "kena": true,
+       "token": 965
+      },
+      "3000": {
+       "kena": true,
+       "token": 2983
+      }
+     }
+    },
+    {
+     "id": "q05",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 479
+      },
+      "1000": {
+       "kena": false,
+       "token": 988
+      },
+      "3000": {
+       "kena": true,
+       "token": 2973
+      }
+     }
+    },
+    {
+     "id": "q06",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 485
+      },
+      "1000": {
+       "kena": true,
+       "token": 993
+      },
+      "3000": {
+       "kena": true,
+       "token": 2993
+      }
+     }
+    },
+    {
+     "id": "q07",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 460
+      },
+      "1000": {
+       "kena": true,
+       "token": 992
+      },
+      "3000": {
+       "kena": true,
+       "token": 2964
+      }
+     }
+    },
+    {
+     "id": "q08",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 498
+      },
+      "1000": {
+       "kena": true,
+       "token": 992
+      },
+      "3000": {
+       "kena": true,
+       "token": 2993
+      }
+     }
+    },
+    {
+     "id": "q09",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 489
+      },
+      "1000": {
+       "kena": true,
+       "token": 991
+      },
+      "3000": {
+       "kena": true,
+       "token": 2992
+      }
+     }
+    },
+    {
+     "id": "q10",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 485
+      },
+      "1000": {
+       "kena": true,
+       "token": 994
+      },
+      "3000": {
+       "kena": true,
+       "token": 3000
+      }
+     }
+    },
+    {
+     "id": "q11",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 495
+      },
+      "1000": {
+       "kena": false,
+       "token": 979
+      },
+      "3000": {
+       "kena": false,
+       "token": 2995
+      }
+     }
+    },
+    {
+     "id": "q12",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 277
+      },
+      "1000": {
+       "kena": true,
+       "token": 277
+      },
+      "3000": {
+       "kena": true,
+       "token": 277
+      }
+     }
+    },
+    {
+     "id": "q13",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 483
+      },
+      "1000": {
+       "kena": true,
+       "token": 837
+      },
+      "3000": {
+       "kena": true,
+       "token": 2007
+      }
+     }
+    },
+    {
+     "id": "q14",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 453
+      },
+      "1000": {
+       "kena": true,
+       "token": 982
+      },
+      "3000": {
+       "kena": true,
+       "token": 2955
+      }
+     }
+    },
+    {
+     "id": "q15",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 479
+      },
+      "1000": {
+       "kena": true,
+       "token": 970
+      },
+      "3000": {
+       "kena": true,
+       "token": 2970
+      }
+     }
+    },
+    {
+     "id": "q16",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 467
+      },
+      "1000": {
+       "kena": true,
+       "token": 1000
+      },
+      "3000": {
+       "kena": true,
+       "token": 2958
+      }
+     }
+    },
+    {
+     "id": "q17",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 486
+      },
+      "1000": {
+       "kena": true,
+       "token": 985
+      },
+      "3000": {
+       "kena": true,
+       "token": 2993
+      }
+     }
+    },
+    {
+     "id": "q18",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 478
+      },
+      "1000": {
+       "kena": false,
+       "token": 980
+      },
+      "3000": {
+       "kena": true,
+       "token": 2967
+      }
+     }
+    },
+    {
+     "id": "q19",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 500
+      },
+      "1000": {
+       "kena": true,
+       "token": 999
+      },
+      "3000": {
+       "kena": true,
+       "token": 2989
+      }
+     }
+    },
+    {
+     "id": "q20",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 476
+      },
+      "1000": {
+       "kena": false,
+       "token": 995
+      },
+      "3000": {
+       "kena": true,
+       "token": 3000
+      }
+     }
+    }
+   ]
+  },
+  {
+   "nama": "V2 + buang bagian rujukan",
+   "hasil": [
+    {
+     "id": "q01",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 435
+      },
+      "1000": {
+       "kena": false,
+       "token": 957
+      },
+      "3000": {
+       "kena": false,
+       "token": 2948
+      }
+     }
+    },
+    {
+     "id": "q02",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 484
+      },
+      "1000": {
+       "kena": true,
+       "token": 995
+      },
+      "3000": {
+       "kena": true,
+       "token": 2992
+      }
+     }
+    },
+    {
+     "id": "q03",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 435
+      },
+      "1000": {
+       "kena": true,
+       "token": 987
+      },
+      "3000": {
+       "kena": true,
+       "token": 2945
+      }
+     }
+    },
+    {
+     "id": "q04",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 490
+      },
+      "1000": {
+       "kena": true,
+       "token": 965
+      },
+      "3000": {
+       "kena": true,
+       "token": 2983
+      }
+     }
+    },
+    {
+     "id": "q05",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 392
+      },
+      "1000": {
+       "kena": false,
+       "token": 901
+      },
+      "3000": {
+       "kena": true,
+       "token": 2987
+      }
+     }
+    },
+    {
+     "id": "q06",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 485
+      },
+      "1000": {
+       "kena": true,
+       "token": 993
+      },
+      "3000": {
+       "kena": true,
+       "token": 2993
+      }
+     }
+    },
+    {
+     "id": "q07",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 454
+      },
+      "1000": {
+       "kena": true,
+       "token": 938
+      },
+      "3000": {
+       "kena": true,
+       "token": 2977
+      }
+     }
+    },
+    {
+     "id": "q08",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 498
+      },
+      "1000": {
+       "kena": true,
+       "token": 992
+      },
+      "3000": {
+       "kena": true,
+       "token": 2987
+      }
+     }
+    },
+    {
+     "id": "q09",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 489
+      },
+      "1000": {
+       "kena": true,
+       "token": 991
+      },
+      "3000": {
+       "kena": true,
+       "token": 2992
+      }
+     }
+    },
+    {
+     "id": "q10",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 495
+      },
+      "1000": {
+       "kena": true,
+       "token": 994
+      },
+      "3000": {
+       "kena": true,
+       "token": 3000
+      }
+     }
+    },
+    {
+     "id": "q11",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 495
+      },
+      "1000": {
+       "kena": false,
+       "token": 979
+      },
+      "3000": {
+       "kena": false,
+       "token": 2995
+      }
+     }
+    },
+    {
+     "id": "q12",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 277
+      },
+      "1000": {
+       "kena": true,
+       "token": 277
+      },
+      "3000": {
+       "kena": true,
+       "token": 277
+      }
+     }
+    },
+    {
+     "id": "q13",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 483
+      },
+      "1000": {
+       "kena": true,
+       "token": 837
+      },
+      "3000": {
+       "kena": true,
+       "token": 2007
+      }
+     }
+    },
+    {
+     "id": "q14",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 453
+      },
+      "1000": {
+       "kena": true,
+       "token": 982
+      },
+      "3000": {
+       "kena": true,
+       "token": 2955
+      }
+     }
+    },
+    {
+     "id": "q15",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 479
+      },
+      "1000": {
+       "kena": true,
+       "token": 970
+      },
+      "3000": {
+       "kena": true,
+       "token": 2970
+      }
+     }
+    },
+    {
+     "id": "q16",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 467
+      },
+      "1000": {
+       "kena": true,
+       "token": 1000
+      },
+      "3000": {
+       "kena": true,
+       "token": 2958
+      }
+     }
+    },
+    {
+     "id": "q17",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 490
+      },
+      "1000": {
+       "kena": false,
+       "token": 983
+      },
+      "3000": {
+       "kena": true,
+       "token": 2992
+      }
+     }
+    },
+    {
+     "id": "q18",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 478
+      },
+      "1000": {
+       "kena": false,
+       "token": 980
+      },
+      "3000": {
+       "kena": true,
+       "token": 2974
+      }
+     }
+    },
+    {
+     "id": "q19",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 500
+      },
+      "1000": {
+       "kena": false,
+       "token": 994
+      },
+      "3000": {
+       "kena": true,
+       "token": 2985
+      }
+     }
+    },
+    {
+     "id": "q20",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 494
+      },
+      "1000": {
+       "kena": false,
+       "token": 984
+      },
+      "3000": {
+       "kena": true,
+       "token": 2986
+      }
+     }
+    }
+   ]
+  },
+  {
+   "nama": "V3 + URL tautan tidak dinilai (bawaan kode)",
+   "hasil": [
+    {
+     "id": "q01",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 435
+      },
+      "1000": {
+       "kena": false,
+       "token": 924
+      },
+      "3000": {
+       "kena": true,
+       "token": 2982
+      }
+     }
+    },
+    {
+     "id": "q02",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 473
+      },
+      "1000": {
+       "kena": true,
+       "token": 990
+      },
+      "3000": {
+       "kena": true,
+       "token": 2976
+      }
+     }
+    },
+    {
+     "id": "q03",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 435
+      },
+      "1000": {
+       "kena": true,
+       "token": 936
+      },
+      "3000": {
+       "kena": true,
+       "token": 2987
+      }
+     }
+    },
+    {
+     "id": "q04",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 490
+      },
+      "1000": {
+       "kena": true,
+       "token": 955
+      },
+      "3000": {
+       "kena": true,
+       "token": 2998
+      }
+     }
+    },
+    {
+     "id": "q05",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 392
+      },
+      "1000": {
+       "kena": false,
+       "token": 901
+      },
+      "3000": {
+       "kena": true,
+       "token": 2959
+      }
+     }
+    },
+    {
+     "id": "q06",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 485
+      },
+      "1000": {
+       "kena": true,
+       "token": 985
+      },
+      "3000": {
+       "kena": true,
+       "token": 3000
+      }
+     }
+    },
+    {
+     "id": "q07",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 500
+      },
+      "1000": {
+       "kena": true,
+       "token": 938
+      },
+      "3000": {
+       "kena": true,
+       "token": 2977
+      }
+     }
+    },
+    {
+     "id": "q08",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 498
+      },
+      "1000": {
+       "kena": true,
+       "token": 1000
+      },
+      "3000": {
+       "kena": true,
+       "token": 2986
+      }
+     }
+    },
+    {
+     "id": "q09",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 489
+      },
+      "1000": {
+       "kena": true,
+       "token": 991
+      },
+      "3000": {
+       "kena": true,
+       "token": 2988
+      }
+     }
+    },
+    {
+     "id": "q10",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 487
+      },
+      "1000": {
+       "kena": true,
+       "token": 993
+      },
+      "3000": {
+       "kena": true,
+       "token": 2998
+      }
+     }
+    },
+    {
+     "id": "q11",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 495
+      },
+      "1000": {
+       "kena": false,
+       "token": 979
+      },
+      "3000": {
+       "kena": false,
+       "token": 2995
+      }
+     }
+    },
+    {
+     "id": "q12",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 277
+      },
+      "1000": {
+       "kena": true,
+       "token": 277
+      },
+      "3000": {
+       "kena": true,
+       "token": 277
+      }
+     }
+    },
+    {
+     "id": "q13",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 483
+      },
+      "1000": {
+       "kena": true,
+       "token": 837
+      },
+      "3000": {
+       "kena": true,
+       "token": 2007
+      }
+     }
+    },
+    {
+     "id": "q14",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 453
+      },
+      "1000": {
+       "kena": true,
+       "token": 971
+      },
+      "3000": {
+       "kena": true,
+       "token": 2962
+      }
+     }
+    },
+    {
+     "id": "q15",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 479
+      },
+      "1000": {
+       "kena": true,
+       "token": 970
+      },
+      "3000": {
+       "kena": true,
+       "token": 2970
+      }
+     }
+    },
+    {
+     "id": "q16",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 467
+      },
+      "1000": {
+       "kena": true,
+       "token": 1000
+      },
+      "3000": {
+       "kena": true,
+       "token": 2958
+      }
+     }
+    },
+    {
+     "id": "q17",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 486
+      },
+      "1000": {
+       "kena": false,
+       "token": 983
+      },
+      "3000": {
+       "kena": true,
+       "token": 2992
+      }
+     }
+    },
+    {
+     "id": "q18",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 478
+      },
+      "1000": {
+       "kena": false,
+       "token": 1000
+      },
+      "3000": {
+       "kena": true,
+       "token": 2997
+      }
+     }
+    },
+    {
+     "id": "q19",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 472
+      },
+      "1000": {
+       "kena": true,
+       "token": 966
+      },
+      "3000": {
+       "kena": true,
+       "token": 2996
+      }
+     }
+    },
+    {
+     "id": "q20",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 494
+      },
+      "1000": {
+       "kena": true,
+       "token": 1000
+      },
+      "3000": {
+       "kena": true,
+       "token": 2986
+      }
+     }
+    }
+   ]
+  },
+  {
+   "nama": "V4 + stemming ringan",
+   "hasil": [
+    {
+     "id": "q01",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 447
+      },
+      "1000": {
+       "kena": false,
+       "token": 946
+      },
+      "3000": {
+       "kena": true,
+       "token": 2921
+      }
+     }
+    },
+    {
+     "id": "q02",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 473
+      },
+      "1000": {
+       "kena": true,
+       "token": 990
+      },
+      "3000": {
+       "kena": true,
+       "token": 2976
+      }
+     }
+    },
+    {
+     "id": "q03",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 435
+      },
+      "1000": {
+       "kena": true,
+       "token": 936
+      },
+      "3000": {
+       "kena": true,
+       "token": 2987
+      }
+     }
+    },
+    {
+     "id": "q04",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 490
+      },
+      "1000": {
+       "kena": true,
+       "token": 955
+      },
+      "3000": {
+       "kena": true,
+       "token": 2998
+      }
+     }
+    },
+    {
+     "id": "q05",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 392
+      },
+      "1000": {
+       "kena": false,
+       "token": 901
+      },
+      "3000": {
+       "kena": true,
+       "token": 2959
+      }
+     }
+    },
+    {
+     "id": "q06",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 485
+      },
+      "1000": {
+       "kena": true,
+       "token": 994
+      },
+      "3000": {
+       "kena": true,
+       "token": 2938
+      }
+     }
+    },
+    {
+     "id": "q07",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 451
+      },
+      "1000": {
+       "kena": true,
+       "token": 976
+      },
+      "3000": {
+       "kena": true,
+       "token": 2976
+      }
+     }
+    },
+    {
+     "id": "q08",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 498
+      },
+      "1000": {
+       "kena": true,
+       "token": 1000
+      },
+      "3000": {
+       "kena": true,
+       "token": 2992
+      }
+     }
+    },
+    {
+     "id": "q09",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 496
+      },
+      "1000": {
+       "kena": true,
+       "token": 991
+      },
+      "3000": {
+       "kena": true,
+       "token": 2997
+      }
+     }
+    },
+    {
+     "id": "q10",
+     "bahasa": "id",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 487
+      },
+      "1000": {
+       "kena": true,
+       "token": 974
+      },
+      "3000": {
+       "kena": true,
+       "token": 2995
+      }
+     }
+    },
+    {
+     "id": "q11",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 493
+      },
+      "1000": {
+       "kena": true,
+       "token": 996
+      },
+      "3000": {
+       "kena": true,
+       "token": 2989
+      }
+     }
+    },
+    {
+     "id": "q12",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 277
+      },
+      "1000": {
+       "kena": true,
+       "token": 277
+      },
+      "3000": {
+       "kena": true,
+       "token": 277
+      }
+     }
+    },
+    {
+     "id": "q13",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 483
+      },
+      "1000": {
+       "kena": true,
+       "token": 837
+      },
+      "3000": {
+       "kena": true,
+       "token": 2007
+      }
+     }
+    },
+    {
+     "id": "q14",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 461
+      },
+      "1000": {
+       "kena": true,
+       "token": 936
+      },
+      "3000": {
+       "kena": true,
+       "token": 2995
+      }
+     }
+    },
+    {
+     "id": "q15",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 479
+      },
+      "1000": {
+       "kena": true,
+       "token": 994
+      },
+      "3000": {
+       "kena": true,
+       "token": 2992
+      }
+     }
+    },
+    {
+     "id": "q16",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 465
+      },
+      "1000": {
+       "kena": true,
+       "token": 984
+      },
+      "3000": {
+       "kena": true,
+       "token": 2970
+      }
+     }
+    },
+    {
+     "id": "q17",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 487
+      },
+      "1000": {
+       "kena": true,
+       "token": 991
+      },
+      "3000": {
+       "kena": true,
+       "token": 2992
+      }
+     }
+    },
+    {
+     "id": "q18",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 478
+      },
+      "1000": {
+       "kena": false,
+       "token": 980
+      },
+      "3000": {
+       "kena": true,
+       "token": 2976
+      }
+     }
+    },
+    {
+     "id": "q19",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": true,
+       "token": 493
+      },
+      "1000": {
+       "kena": true,
+       "token": 979
+      },
+      "3000": {
+       "kena": true,
+       "token": 2994
+      }
+     }
+    },
+    {
+     "id": "q20",
+     "bahasa": "en",
+     "status": "valid",
+     "per_anggaran": {
+      "500": {
+       "kena": false,
+       "token": 494
+      },
+      "1000": {
+       "kena": true,
+       "token": 1000
+      },
+      "3000": {
+       "kena": true,
+       "token": 2994
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
