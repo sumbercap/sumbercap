@@ -96,7 +96,7 @@ Semua angka di bawah berasal dari pengukuran di repositori ini (`bench/`), pada 
 
 - **Pemilihan potongan:** pada 40 pertanyaan faktual pendek (halaman acuan diberikan langsung), fakta jawaban ada di keluaran pada 38 dari 40 pertanyaan dengan anggaran 3000 token, 34 dari 40 pada 1000 token, dan 28 dari 40 pada 500 token. Satu pertanyaan sama dengan 2,5 poin persentase, jadi selisih satu atau dua pertanyaan adalah derau.
 - **Biaya platform Apify** (memori 1024 MB, 200 run, mode `urls`): median 0,00024 sampai 0,00031 USD per run, p95 0,00045 sampai 0,00058 USD, tertinggi teramati 0,00135 USD. Tidak termasuk biaya penyedia pencarian.
-- **Ketahanan:** 1.000 panggilan berurutan ke server lokal tanpa kegagalan; RSS naik sekitar 1 sampai 2 MB setelah pemanasan.
+- **Ketahanan:** 1.000 panggilan berurutan ke server lokal tanpa kegagalan; RSS naik 1 sampai 3 MB setelah pemanasan (diuji di Node 22 dan Node 24).
 
 Klaim bahwa SumberCap "menghemat biaya AI" belum dibuat: belum ada perbandingan dengan alat lain.
 

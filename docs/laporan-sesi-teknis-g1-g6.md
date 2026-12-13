@@ -18,7 +18,7 @@ Enam gerbang di `arsitektur-teknis.md` (Bagian 14.1) sudah dijalankan. Semuanya 
 | G3 | Pustaka dikunci, lockfile dibuat | **Lulus** | 275 paket diaudit (umur rilis dan lisensi); hasil identik di dua mesin |
 | G4 | 100 halaman dan 20 pertanyaan tersedia | **Lulus** | 100/100 halaman terunduh dan terekstraksi; 20 pertanyaan dev + 20 pertanyaan holdout |
 | G5 | Protokol biaya dijalankan, harga ditetapkan | **Lulus** | 200 run akhir pada 1024 MB; margin p95 1,61 kali (aturan 1,5 kali) |
-| G6 | Suite SSRF dan uji ketahanan lulus | **Lulus** | 57 uji SSRF; 1.000 iterasi tanpa kegagalan, pertumbuhan memori 1 sampai 2 MB |
+| G6 | Suite SSRF dan uji ketahanan lulus | **Lulus** | 57 uji SSRF; 1.000 iterasi tanpa kegagalan di Node 22 dan Node 24, pertumbuhan memori 1 sampai 3,3 MB |
 
 Seluruh rangkaian uji otomatis: **115 uji, 0 gagal**, ditambah audit rantai pasokan yang lulus.
 
@@ -168,7 +168,8 @@ Pelacak menunjukkan satu penguraian memakan 8,7 detik jam dinding tetapi hanya 1
 - Aliran data tanpa akhir: dipotong di batas ukuran dalam beberapa detik.
 - 1.000 panggilan `research` berurutan ke server lokal (satu halaman sekitar 140 KB, masing-masing membuat dan menutup `SafeFetcher`): 0 kegagalan, 60 ms per iterasi. RSS 222 MB (iterasi 100) menjadi 229 MB (iterasi 1000); setelah pemanasan, pertumbuhan 1,8 MB pada pengukuran pertama dan 1,0 MB pada pengulangan. Heap naik sekitar 0,6 MB per 1000 iterasi; memori eksternal dan buffer datar.
 - **Batas yang ditetapkan dari hasil pertama:** pertumbuhan RSS setelah pemanasan tidak boleh melebihi **10 MB** (`npm run ketahanan -- --batas-mb=10`).
-- Lingkungan: Node 22.23.5. Konfirmasi di Codespace (Node 24) belum dilakukan.
+- Lingkungan: Node 22.23.5 (lingkungan saya) dan Node 24.22.2 (Codespace, dijalankan pengguna).
+- **Konfirmasi Node 24:** 0 kegagalan, 73 ms per iterasi. RSS 390,8 MB (iterasi 100) menjadi 410,8 MB (iterasi 1000); pertumbuhan setelah pemanasan 3,3 MB (kemiringan 3,8 MB per 1000 iterasi), heap turun 1,0 MB per 1000 iterasi, memori eksternal datar. Lulus batas 10 MB. Catatan: tingkat RSS di Node 24 sekitar dua kali Node 22 (heap sama, sekitar 44 MB; eksternal 8,5 MB lawan 3,9 MB). Selisih tingkat dasar itu tidak dijelaskan, tetapi datar setelah pemanasan sehingga bukan kebocoran. Puncak memori Actor nyata (Node 24 di Apify) tetap 343 MB pada 200 run.
 
 ---
 
@@ -257,7 +258,7 @@ Pelajaran: tiga cacat nyata (7, 8, 9) hanya terlihat dari pengukuran biaya pada 
 - Pengukuran biaya: 50 run per skenario, berurutan (bukan paralel), satu waktu, satu wilayah, hanya Wikipedia sebagai sumber, mode `urls`. Ekor lambat dari platform (penyalaan kontainer 12,7 detik teramati sekali) di luar kendali kita.
 - Fakta jawaban ditulis dari ingatan (divalidasi otomatis terhadap halaman). Pertanyaan faktual pendek lebih mudah daripada pertanyaan analitis.
 - Set pengembangan sudah dipakai menyetel; set holdout hanya 20 pertanyaan.
-- Uji ketahanan 1.000 iterasi dijalankan di lingkungan Node 22.23.5 dan memakai satu halaman sintetis; belum dikonfirmasi di Codespace (Node 24).
+- Uji ketahanan 1.000 iterasi memakai satu halaman sintetis (sekitar 140 KB) dan server lokal; dikonfirmasi pada Node 22 dan Node 24, tetapi tidak mencakup situs nyata yang lambat atau berubah-ubah.
 - Komisi platform Apify pada harga yang akan dipasang belum dihitung.
 
 ---
@@ -284,7 +285,6 @@ Menurut definisi selesai arsitektur (Bagian 14.3), yang **belum** dikerjakan:
 6. Putuskan solusi key penyedia di jalur MCP (Bagian 6.2) dan kebijakan versi (butir 14).
 7. Cari penguji eksternal (roadmap: minggu 5 sampai 6).
 8. Perbandingan dengan Tavily, Firecrawl, Jina (arsitektur 11.5) sebelum klaim "menghemat biaya AI".
-9. Konfirmasi uji ketahanan di Node 24.
 
 ---
 
