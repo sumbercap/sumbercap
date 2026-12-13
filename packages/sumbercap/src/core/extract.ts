@@ -45,11 +45,16 @@ export interface ExtractOptions {
   /** Mempertahankan alamat tautan dan gambar di markdown. Bawaan: true. Mengubah tautan jadi teks menghemat sekitar 46% token pada korpus uji, tetapi gagal aturan keputusan (kalah 1 pertanyaan pada set baru, anggaran 1000); ditunda ke v1.1. */
   keepLinks?: boolean;
   langFallback?: string;
+  /** Hanya untuk pengukuran: dipanggil dengan nama tahap dan lama (ms). */
+  onPhase?: (name: string, ms: number) => void;
 }
 
 export function extractPage(html: string, opts: ExtractOptions = {}): Extracted | null {
   const htmlLangFallback = opts.langFallback;
+  let tP = performance.now();
+  const fase = (nama: string): void => { const n = performance.now(); opts.onPhase?.(nama, Math.round(n - tP)); tP = n; };
   const { document } = parseHTML(html);
+  fase("parse_html");
   if (!document.documentElement) return null;
 
   // Metadata dibaca sebelum DOM dibersihkan.
@@ -65,7 +70,9 @@ export function extractPage(html: string, opts: ExtractOptions = {}): Extracted 
   const htmlLang = (document.documentElement.getAttribute("lang") ?? htmlLangFallback ?? "").toLowerCase().split(/[-_]/)[0] ?? "";
   const docTitle = document.querySelector("title")?.textContent?.trim() || null;
 
+  fase("metadata");
   for (const el of [...document.querySelectorAll(JUNK)]) el.remove();
+  fase("bersihkan");
   const bodyHtml = document.body?.innerHTML ?? "";
 
   const td = makeTurndown();
@@ -78,6 +85,7 @@ export function extractPage(html: string, opts: ExtractOptions = {}): Extracted 
       title = art.title?.trim() || title;
     }
   } catch { /* lanjut ke cadangan */ }
+  fase("readability_turndown");
 
   if (plainLength(markdown) < 200 && bodyHtml) {
     const { document: d2 } = parseHTML(`<html><body>${bodyHtml}</body></html>`);
@@ -89,9 +97,13 @@ export function extractPage(html: string, opts: ExtractOptions = {}): Extracted 
       if (plainLength(markdown) >= 200) break;
     }
   }
+  fase("cadangan");
   if (opts.keepLinks === false) markdown = normalizeMarkdown(linksToText(markdown));
   if (plainLength(markdown) < 40) return null;
 
   const lang = /^[a-z]{2,3}$/.test(htmlLang) ? htmlLang : detectLanguage(markdown);
-  return { title, published, language: lang, markdown, contentHash: hashText(markdown) };
+  fase("bahasa");
+  const out = { title, published, language: lang, markdown, contentHash: hashText(markdown) };
+  fase("hash");
+  return out;
 }

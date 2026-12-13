@@ -1,0 +1,2266 @@
+{
+ "memori_mb": 2048,
+ "aktor": "steven_oktavian~sumbercap",
+ "run": [
+  {
+   "skenario": "berat3",
+   "i": 0,
+   "diminta": 3,
+   "runId": "U6zdCceH2MxQo6eJa",
+   "status": "SUCCEEDED",
+   "durasi_s": 6.408,
+   "mem_max_mb": 306,
+   "cu": 0.00356,
+   "datasetId": "M1ihqueinCGWxv5Yt",
+   "ok": 3,
+   "tokens_out": 2996,
+   "elapsed_ms": 2998,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 2997,
+    "robots_ms": [
+     48,
+     42,
+     0
+    ],
+    "fetch": [
+     {
+      "ms": 110,
+      "hdr": 19,
+      "body": 90,
+      "cpu": 151,
+      "kb": 1223,
+      "cl_kb": null,
+      "enc": "gzip"
+     },
+     {
+      "ms": 972,
+      "hdr": 9,
+      "body": 960,
+      "cpu": 1336,
+      "kb": 2040,
+      "cl_kb": null,
+      "enc": "gzip"
+     },
+     {
+      "ms": 1350,
+      "hdr": 1231,
+      "body": 117,
+      "cpu": 1730,
+      "kb": 1009,
+      "cl_kb": null,
+      "enc": "gzip"
+     }
+    ],
+    "uraikan": [
+     {
+      "ms": 849,
+      "cpu": 1166,
+      "antre": 0,
+      "parse_html": 126,
+      "metadata": 28,
+      "bersihkan": 13,
+      "readability_turndown": 576,
+      "cadangan": 1,
+      "bahasa": 1,
+      "hash": 3,
+      "potong": 100,
+      "url": "//id.wikipedia.org/wiki/Kopi"
+     },
+     {
+      "ms": 1215,
+      "cpu": 1543,
+      "antre": 0,
+      "parse_html": 134,
+      "metadata": 28,
+      "bersihkan": 33,
+      "readability_turndown": 883,
+      "cadangan": 2,
+      "bahasa": 2,
+      "hash": 4,
+      "potong": 128,
+      "url": "wikipedia.org/wiki/Indonesia"
+     },
+     {
+      "ms": 571,
+      "cpu": 723,
+      "antre": 0,
+      "parse_html": 70,
+      "metadata": 26,
+      "bersihkan": 7,
+      "readability_turndown": 413,
+      "cadangan": 1,
+      "bahasa": 1,
+      "hash": 2,
+      "potong": 52,
+      "url": "d.wikipedia.org/wiki/Jakarta"
+     }
+    ],
+    "tutup_ms": 3
+   },
+   "usd": 0.0007741075364202261,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.000712,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.399823516607285e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.0000013675540685653687,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 1,
+   "diminta": 3,
+   "runId": "xp1VfMl7nirqEJ8dt",
+   "status": "SUCCEEDED",
+   "durasi_s": 4.983,
+   "mem_max_mb": 318,
+   "cu": 0.002768333333333333,
+   "datasetId": "5TGbqEk28weAsj5vr",
+   "ok": 3,
+   "tokens_out": 2999,
+   "elapsed_ms": 3304,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 3304,
+    "robots_ms": [
+     79,
+     74,
+     73
+    ],
+    "fetch": [
+     {
+      "ms": 90,
+      "hdr": 8,
+      "body": 80,
+      "cpu": 145,
+      "kb": 1315,
+      "cl_kb": 187,
+      "enc": "gzip"
+     },
+     {
+      "ms": 794,
+      "hdr": 7,
+      "body": 785,
+      "cpu": 1085,
+      "kb": 1969,
+      "cl_kb": 285,
+      "enc": "gzip"
+     },
+     {
+      "ms": 1830,
+      "hdr": 15,
+      "body": 1813,
+      "cpu": 2391,
+      "kb": 2039,
+      "cl_kb": 433,
+      "enc": "gzip"
+     }
+    ],
+    "uraikan": [
+     {
+      "ms": 702,
+      "cpu": 937,
+      "antre": 0,
+      "parse_html": 107,
+      "metadata": 30,
+      "bersihkan": 13,
+      "readability_turndown": 478,
+      "cadangan": 1,
+      "bahasa": 1,
+      "hash": 2,
+      "potong": 71,
+      "url": ".wikipedia.org/wiki/Soeharto"
+     },
+     {
+      "ms": 1031,
+      "cpu": 1299,
+      "antre": 0,
+      "parse_html": 126,
+      "metadata": 21,
+      "bersihkan": 28,
+      "readability_turndown": 766,
+      "cadangan": 2,
+      "bahasa": 6,
+      "hash": 8,
+      "potong": 75,
+      "url": "pedia.org/wiki/Mount_Everest"
+     },
+     {
+      "ms": 1325,
+      "cpu": 1565,
+      "antre": 0,
+      "parse_html": 150,
+      "metadata": 23,
+      "bersihkan": 8,
+      "readability_turndown": 1047,
+      "cadangan": 2,
+      "bahasa": 5,
+      "hash": 4,
+      "potong": 86,
+      "url": "ipedia.org/wiki/Roman_Empire"
+     }
+    ],
+    "tutup_ms": 13
+   },
+   "usd": 0.0006161897592196862,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.0005536666666666666,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.437076419591904e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.0000017793849110603334,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 2,
+   "diminta": 3,
+   "runId": "KMb3sPZTpvrRKj6iU",
+   "status": "SUCCEEDED",
+   "durasi_s": 4.895,
+   "mem_max_mb": 328,
+   "cu": 0.0027194444444444445,
+   "datasetId": "vFKhM43mbwaXTDZ8J",
+   "ok": 3,
+   "tokens_out": 2998,
+   "elapsed_ms": 3546,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 3546,
+    "robots_ms": [
+     48,
+     68,
+     55
+    ],
+    "fetch": [
+     {
+      "ms": 95,
+      "hdr": 5,
+      "body": 89,
+      "cpu": 152,
+      "kb": 1448,
+      "cl_kb": 192,
+      "enc": "gzip"
+     },
+     {
+      "ms": 1202,
+      "hdr": 9,
+      "body": 1191,
+      "cpu": 1588,
+      "kb": 2040,
+      "cl_kb": 377,
+      "enc": "gzip"
+     },
+     {
+      "ms": 2191,
+      "hdr": 11,
+      "body": 2178,
+      "cpu": 2829,
+      "kb": 2042,
+      "cl_kb": 423,
+      "enc": "gzip"
+     }
+    ],
+    "uraikan": [
+     {
+      "ms": 1093,
+      "cpu": 1419,
+      "antre": 0,
+      "parse_html": 158,
+      "metadata": 30,
+      "bersihkan": 21,
+      "readability_turndown": 788,
+      "cadangan": 1,
+      "bahasa": 1,
+      "hash": 2,
+      "potong": 93,
+      "url": "ipedia.org/wiki/Amazon_River"
+     },
+     {
+      "ms": 989,
+      "cpu": 1227,
+      "antre": 0,
+      "parse_html": 119,
+      "metadata": 14,
+      "bersihkan": 9,
+      "readability_turndown": 722,
+      "cadangan": 6,
+      "bahasa": 3,
+      "hash": 4,
+      "potong": 111,
+      "url": "wikipedia.org/wiki/Indonesia"
+     },
+     {
+      "ms": 1215,
+      "cpu": 1425,
+      "antre": 0,
+      "parse_html": 193,
+      "metadata": 33,
+      "bersihkan": 10,
+      "readability_turndown": 884,
+      "cadangan": 2,
+      "bahasa": 2,
+      "hash": 7,
+      "potong": 85,
+      "url": "edia.org/wiki/Climate_change"
+     }
+    ],
+    "tutup_ms": 2
+   },
+   "usd": 0.0006065161498718792,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.0005438888888888889,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.329508662223816e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.0000018943101167678833,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 3,
+   "diminta": 3,
+   "runId": "V6cf8jHs0KnWmwndO",
+   "status": "SUCCEEDED",
+   "durasi_s": 3.19,
+   "mem_max_mb": 224,
+   "cu": 0.0017722222222222221,
+   "datasetId": "sG1e1FoD5c7g6qfah",
+   "ok": 3,
+   "tokens_out": 2989,
+   "elapsed_ms": 2090,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 2090,
+    "robots_ms": [
+     39,
+     30,
+     0
+    ],
+    "fetch": [
+     {
+      "ms": 20,
+      "hdr": 4,
+      "body": 14,
+      "cpu": 60,
+      "kb": 1223,
+      "cl_kb": 190,
+      "enc": "gzip"
+     },
+     {
+      "ms": 914,
+      "hdr": 7,
+      "body": 906,
+      "cpu": 1316,
+      "kb": 1009,
+      "cl_kb": 153,
+      "enc": "gzip"
+     },
+     {
+      "ms": 598,
+      "hdr": 582,
+      "body": 15,
+      "cpu": 680,
+      "kb": 1315,
+      "cl_kb": 187,
+      "enc": "gzip"
+     }
+    ],
+    "uraikan": [
+     {
+      "ms": 890,
+      "cpu": 1250,
+      "antre": 0,
+      "parse_html": 140,
+      "metadata": 26,
+      "bersihkan": 9,
+      "readability_turndown": 604,
+      "cadangan": 1,
+      "bahasa": 1,
+      "hash": 3,
+      "potong": 105,
+      "url": "//id.wikipedia.org/wiki/Kopi"
+     },
+     {
+      "ms": 574,
+      "cpu": 660,
+      "antre": 0,
+      "parse_html": 88,
+      "metadata": 24,
+      "bersihkan": 13,
+      "readability_turndown": 375,
+      "cadangan": 1,
+      "bahasa": 1,
+      "hash": 6,
+      "potong": 67,
+      "url": "d.wikipedia.org/wiki/Jakarta"
+     },
+     {
+      "ms": 457,
+      "cpu": 540,
+      "antre": 0,
+      "parse_html": 65,
+      "metadata": 18,
+      "bersihkan": 7,
+      "readability_turndown": 314,
+      "cadangan": 2,
+      "bahasa": 1,
+      "hash": 2,
+      "potong": 48,
+      "url": ".wikipedia.org/wiki/Soeharto"
+     }
+    ],
+    "tutup_ms": 4
+   },
+   "usd": 0.00041621982466843397,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.00035444444444444445,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.81286507844925e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 9.940937161445619e-7,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 4,
+   "diminta": 3,
+   "runId": "VFBy9Zv6UfhaC95vp",
+   "status": "SUCCEEDED",
+   "durasi_s": 7.375,
+   "mem_max_mb": 323,
+   "cu": 0.004097222222222223,
+   "datasetId": "Zfjccd45aqevtk29B",
+   "ok": 3,
+   "tokens_out": 2983,
+   "elapsed_ms": 5582,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 5582,
+    "robots_ms": [
+     183,
+     169,
+     1
+    ],
+    "fetch": [
+     {
+      "ms": 176,
+      "hdr": 24,
+      "body": 146,
+      "cpu": 161,
+      "kb": 1969,
+      "cl_kb": 285,
+      "enc": "gzip"
+     },
+     {
+      "ms": 2271,
+      "hdr": 44,
+      "body": 2222,
+      "cpu": 1971,
+      "kb": 2039,
+      "cl_kb": 433,
+      "enc": "gzip"
+     },
+     {
+      "ms": 1638,
+      "hdr": 1501,
+      "body": 136,
+      "cpu": 1645,
+      "kb": 1448,
+      "cl_kb": 192,
+      "enc": "gzip"
+     }
+    ],
+    "uraikan": [
+     {
+      "ms": 2087,
+      "cpu": 1800,
+      "antre": 0,
+      "parse_html": 362,
+      "metadata": 37,
+      "bersihkan": 27,
+      "readability_turndown": 1474,
+      "cadangan": 2,
+      "bahasa": 5,
+      "hash": 3,
+      "potong": 178,
+      "url": "pedia.org/wiki/Mount_Everest"
+     },
+     {
+      "ms": 1487,
+      "cpu": 1453,
+      "antre": 0,
+      "parse_html": 185,
+      "metadata": 69,
+      "bersihkan": 9,
+      "readability_turndown": 1105,
+      "cadangan": 2,
+      "bahasa": 2,
+      "hash": 4,
+      "potong": 112,
+      "url": "ipedia.org/wiki/Roman_Empire"
+     },
+     {
+      "ms": 1388,
+      "cpu": 1245,
+      "antre": 0,
+      "parse_html": 98,
+      "metadata": 72,
+      "bersihkan": 19,
+      "readability_turndown": 1035,
+      "cadangan": 1,
+      "bahasa": 1,
+      "hash": 2,
+      "potong": 160,
+      "url": "ipedia.org/wiki/Amazon_River"
+     }
+    ],
+    "tutup_ms": 1
+   },
+   "usd": 0.000883399678286579,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.0008194444444444446,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.643364369869233e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.0000031908974051475527,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 5,
+   "diminta": 3,
+   "runId": "AEij6CP2Gsxad3v3f",
+   "status": "SUCCEEDED",
+   "durasi_s": 5.668,
+   "mem_max_mb": 340,
+   "cu": 0.003148888888888889,
+   "datasetId": "CXVYayJ6y5zxd5Svu",
+   "ok": 3,
+   "tokens_out": 2995,
+   "elapsed_ms": 3551,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 3551,
+    "robots_ms": [
+     39,
+     39,
+     51
+    ],
+    "fetch": [
+     {
+      "ms": 56,
+      "hdr": 12,
+      "body": 41,
+      "cpu": 164,
+      "kb": 1223,
+      "cl_kb": 190,
+      "enc": "gzip"
+     },
+     {
+      "ms": 888,
+      "hdr": 6,
+      "body": 880,
+      "cpu": 1325,
+      "kb": 2040,
+      "cl_kb": 377,
+      "enc": "gzip"
+     },
+     {
+      "ms": 2079,
+      "hdr": 3,
+      "body": 2074,
+      "cpu": 2796,
+      "kb": 2042,
+      "cl_kb": 423,
+      "enc": "gzip"
+     }
+    ],
+    "uraikan": [
+     {
+      "ms": 822,
+      "cpu": 1145,
+      "antre": 0,
+      "parse_html": 80,
+      "metadata": 18,
+      "bersihkan": 10,
+      "readability_turndown": 587,
+      "cadangan": 1,
+      "bahasa": 1,
+      "hash": 4,
+      "potong": 120,
+      "url": "//id.wikipedia.org/wiki/Kopi"
+     },
+     {
+      "ms": 1187,
+      "cpu": 1473,
+      "antre": 0,
+      "parse_html": 127,
+      "metadata": 23,
+      "bersihkan": 31,
+      "readability_turndown": 848,
+      "cadangan": 2,
+      "bahasa": 2,
+      "hash": 5,
+      "potong": 148,
+      "url": "wikipedia.org/wiki/Indonesia"
+     },
+     {
+      "ms": 1348,
+      "cpu": 1465,
+      "antre": 0,
+      "parse_html": 294,
+      "metadata": 48,
+      "bersihkan": 8,
+      "readability_turndown": 906,
+      "cadangan": 2,
+      "bahasa": 2,
+      "hash": 4,
+      "potong": 85,
+      "url": "edia.org/wiki/Climate_change"
+     }
+    ],
+    "tutup_ms": 2
+   },
+   "usd": 0.000692463339553939,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.0006297777777777778,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.933005690574647e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.0000018922612071037294,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 6,
+   "diminta": 3,
+   "runId": "qMrNNUj4nTUrX7zJn",
+   "status": "SUCCEEDED",
+   "durasi_s": 2.911,
+   "mem_max_mb": 293,
+   "cu": 0.0016172222222222222,
+   "datasetId": "GMURAxv5c2LSxbTSe",
+   "ok": 3,
+   "tokens_out": 2998,
+   "elapsed_ms": 1825,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 1825,
+    "robots_ms": [
+     49,
+     43,
+     47
+    ],
+    "fetch": [
+     {
+      "ms": 21,
+      "hdr": 5,
+      "body": 15,
+      "cpu": 68,
+      "kb": 1009,
+      "cl_kb": 153,
+      "enc": "gzip"
+     },
+     {
+      "ms": 567,
+      "hdr": 10,
+      "body": 555,
+      "cpu": 954,
+      "kb": 1315,
+      "cl_kb": 187,
+      "enc": "gzip"
+     },
+     {
+      "ms": 984,
+      "hdr": 3,
+      "body": 979,
+      "cpu": 1581,
+      "kb": 1969,
+      "cl_kb": 285,
+      "enc": "gzip"
+     }
+    ],
+    "uraikan": [
+     {
+      "ms": 541,
+      "cpu": 876,
+      "antre": 0,
+      "parse_html": 101,
+      "metadata": 15,
+      "bersihkan": 7,
+      "readability_turndown": 342,
+      "cadangan": 5,
+      "bahasa": 1,
+      "hash": 2,
+      "potong": 66,
+      "url": "d.wikipedia.org/wiki/Jakarta"
+     },
+     {
+      "ms": 414,
+      "cpu": 621,
+      "antre": 0,
+      "parse_html": 79,
+      "metadata": 11,
+      "bersihkan": 7,
+      "readability_turndown": 272,
+      "cadangan": 1,
+      "bahasa": 1,
+      "hash": 2,
+      "potong": 41,
+      "url": ".wikipedia.org/wiki/Soeharto"
+     },
+     {
+      "ms": 743,
+      "cpu": 933,
+      "antre": 0,
+      "parse_html": 74,
+      "metadata": 11,
+      "bersihkan": 7,
+      "readability_turndown": 572,
+      "cadangan": 2,
+      "bahasa": 2,
+      "hash": 3,
+      "potong": 72,
+      "url": "pedia.org/wiki/Mount_Everest"
+     }
+    ],
+    "tutup_ms": 2
+   },
+   "usd": 0.00038572502059903415,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.00032344444444444445,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.515307515859604e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.0000015290454030036928,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 7,
+   "diminta": 3,
+   "runId": "GF8I0Nnd7ZTVepWvr",
+   "status": "SUCCEEDED",
+   "durasi_s": 4.269,
+   "mem_max_mb": 302,
+   "cu": 0.0023716666666666665,
+   "datasetId": "VXWfnIfcK419EFzGF",
+   "ok": 3,
+   "tokens_out": 2980,
+   "elapsed_ms": 3041,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 3041,
+    "robots_ms": [
+     44,
+     38,
+     0
+    ],
+    "fetch": [
+     {
+      "ms": 29,
+      "hdr": 10,
+      "body": 17,
+      "cpu": 77,
+      "kb": 1448,
+      "cl_kb": 192,
+      "enc": "gzip"
+     },
+     {
+      "ms": 1009,
+      "hdr": 5,
+      "body": 1002,
+      "cpu": 1518,
+      "kb": 2039,
+      "cl_kb": 433,
+      "enc": "gzip"
+     },
+     {
+      "ms": 1062,
+      "hdr": 958,
+      "body": 102,
+      "cpu": 1425,
+      "kb": 2042,
+      "cl_kb": 423,
+      "enc": "gzip"
+     }
+    ],
+    "uraikan": [
+     {
+      "ms": 972,
+      "cpu": 1429,
+      "antre": 0,
+      "parse_html": 162,
+      "metadata": 25,
+      "bersihkan": 15,
+      "readability_turndown": 671,
+      "cadangan": 1,
+      "bahasa": 1,
+      "hash": 2,
+      "potong": 94,
+      "url": "ipedia.org/wiki/Amazon_River"
+     },
+     {
+      "ms": 950,
+      "cpu": 1239,
+      "antre": 0,
+      "parse_html": 111,
+      "metadata": 20,
+      "bersihkan": 26,
+      "readability_turndown": 685,
+      "cadangan": 2,
+      "bahasa": 2,
+      "hash": 4,
+      "potong": 101,
+      "url": "ipedia.org/wiki/Roman_Empire"
+     },
+     {
+      "ms": 876,
+      "cpu": 1118,
+      "antre": 0,
+      "parse_html": 89,
+      "metadata": 14,
+      "bersihkan": 9,
+      "readability_turndown": 685,
+      "cadangan": 2,
+      "bahasa": 2,
+      "hash": 3,
+      "potong": 71,
+      "url": "edia.org/wiki/Climate_change"
+     }
+    ],
+    "tutup_ms": 1
+   },
+   "usd": 0.0005368670429637035,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.00047433333333333333,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.608439773321152e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.000001772865653038025,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 8,
+   "diminta": 3,
+   "runId": "YDwlBCcZBdqb8b3d0",
+   "status": "SUCCEEDED",
+   "durasi_s": 4.623,
+   "mem_max_mb": 278,
+   "cu": 0.0025683333333333335,
+   "datasetId": "MA766q4NbYhPmGzSE",
+   "ok": 3,
+   "tokens_out": 2996,
+   "elapsed_ms": 3496,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 3496,
+    "robots_ms": [
+     77,
+     64,
+     0
+    ],
+    "fetch": [
+     {
+      "ms": 139,
+      "hdr": 21,
+      "body": 117,
+      "cpu": 131,
+      "kb": 1223,
+      "cl_kb": 190,
+      "enc": "gzip"
+     },
+     {
+      "ms": 1243,
+      "hdr": 9,
+      "body": 1232,
+      "cpu": 1255,
+      "kb": 2040,
+      "cl_kb": 377,
+      "enc": "gzip"
+     },
+     {
+      "ms": 1593,
+      "hdr": 9,
+      "body": 1583,
+      "cpu": 1617,
+      "kb": 1009,
+      "cl_kb": 153,
+      "enc": "gzip"
+     }
+    ],
+    "uraikan": [
+     {
+      "ms": 1088,
+      "cpu": 1100,
+      "antre": 0,
+      "parse_html": 108,
+      "metadata": 37,
+      "bersihkan": 13,
+      "readability_turndown": 816,
+      "cadangan": 1,
+      "bahasa": 1,
+      "hash": 5,
+      "potong": 106,
+      "url": "//id.wikipedia.org/wiki/Kopi"
+     },
+     {
+      "ms": 1463,
+      "cpu": 1448,
+      "antre": 0,
+      "parse_html": 168,
+      "metadata": 36,
+      "bersihkan": 45,
+      "readability_turndown": 1066,
+      "cadangan": 6,
+      "bahasa": 2,
+      "hash": 4,
+      "potong": 136,
+      "url": "wikipedia.org/wiki/Indonesia"
+     },
+     {
+      "ms": 524,
+      "cpu": 686,
+      "antre": 0,
+      "parse_html": 67,
+      "metadata": 20,
+      "bersihkan": 6,
+      "readability_turndown": 370,
+      "cadangan": 1,
+      "bahasa": 1,
+      "hash": 2,
+      "potong": 57,
+      "url": "d.wikipedia.org/wiki/Jakarta"
+     }
+    ],
+    "tutup_ms": 2
+   },
+   "usd": 0.0005757583706031244,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.0005136666666666667,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.416587322950363e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.0000013500452041625978,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 9,
+   "diminta": 3,
+   "runId": "JeXO0FtuVF7gTsdBG",
+   "status": "SUCCEEDED",
+   "durasi_s": 4.452,
+   "mem_max_mb": 354,
+   "cu": 0.0024733333333333335,
+   "datasetId": "LMXAEkqTTcIAff0Jf",
+   "ok": 3,
+   "tokens_out": 2999,
+   "elapsed_ms": 3190,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 3189,
+    "robots_ms": [
+     42,
+     39,
+     38
+    ],
+    "fetch": [
+     {
+      "ms": 41,
+      "hdr": 6,
+      "body": 33,
+      "cpu": 107,
+      "kb": 1315,
+      "cl_kb": 187,
+      "enc": "gzip"
+     },
+     {
+      "ms": 724,
+      "hdr": 5,
+      "body": 718,
+      "cpu": 1029,
+      "kb": 1969,
+      "cl_kb": 285,
+      "enc": "gzip"
+     },
+     {
+      "ms": 1651,
+      "hdr": 11,
+      "body": 1638,
+      "cpu": 2185,
+      "kb": 2039,
+      "cl_kb": 433,
+      "enc": "gzip"
+     }
+    ],
+    "uraikan": [
+     {
+      "ms": 660,
+      "cpu": 909,
+      "antre": 0,
+      "parse_html": 143,
+      "metadata": 21,
+      "bersihkan": 20,
+      "readability_turndown": 380,
+      "cadangan": 1,
+      "bahasa": 1,
+      "hash": 6,
+      "potong": 88,
+      "url": ".wikipedia.org/wiki/Soeharto"
+     },
+     {
+      "ms": 921,
+      "cpu": 1151,
+      "antre": 0,
+      "parse_html": 124,
+      "metadata": 13,
+      "bersihkan": 8,
+      "readability_turndown": 676,
+      "cadangan": 2,
+      "bahasa": 2,
+      "hash": 3,
+      "potong": 93,
+      "url": "pedia.org/wiki/Mount_Everest"
+     },
+     {
+      "ms": 1401,
+      "cpu": 1363,
+      "antre": 0,
+      "parse_html": 136,
+      "metadata": 18,
+      "bersihkan": 41,
+      "readability_turndown": 1069,
+      "cadangan": 2,
+      "bahasa": 13,
+      "hash": 4,
+      "potong": 118,
+      "url": "ipedia.org/wiki/Roman_Empire"
+     }
+    ],
+    "tutup_ms": 14
+   },
+   "usd": 0.000557719588632385,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.0004946666666666667,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.451046258211136e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.0000023078173398971558,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 10,
+   "diminta": 3,
+   "runId": "GeISHDT0d2TreFJti",
+   "status": "SUCCEEDED",
+   "durasi_s": 4.418,
+   "mem_max_mb": 389,
+   "cu": 0.0024544444444444444,
+   "datasetId": "PMQEnkcOysoqWiz6f",
+   "ok": 3,
+   "tokens_out": 2998,
+   "elapsed_ms": 3028,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 3028,
+    "robots_ms": [
+     31,
+     40,
+     35
+    ],
+    "fetch": [
+     {
+      "ms": 21,
+      "hdr": 4,
+      "body": 16,
+      "cpu": 86,
+      "kb": 1448,
+      "cl_kb": 192,
+      "enc": "gzip"
+     },
+     {
+      "ms": 978,
+      "hdr": 6,
+      "body": 970,
+      "cpu": 1551,
+      "kb": 2040,
+      "cl_kb": 377,
+      "enc": "gzip"
+     },
+     {
+      "ms": 1921,
+      "hdr": 8,
+      "body": 1911,
+      "cpu": 2790,
+      "kb": 2042,
+      "cl_kb": 423,
+      "enc": "gzip"
+     }
+    ],
+    "uraikan": [
+     {
+      "ms": 939,
+      "cpu": 1441,
+      "antre": 0,
+      "parse_html": 126,
+      "metadata": 23,
+      "bersihkan": 11,
+      "readability_turndown": 671,
+      "cadangan": 1,
+      "bahasa": 1,
+      "hash": 3,
+      "potong": 102,
+      "url": "ipedia.org/wiki/Amazon_River"
+     },
+     {
+      "ms": 939,
+      "cpu": 1238,
+      "antre": 0,
+      "parse_html": 114,
+      "metadata": 16,
+      "bersihkan": 31,
+      "readability_turndown": 658,
+      "cadangan": 2,
+      "bahasa": 2,
+      "hash": 4,
+      "potong": 112,
+      "url": "wikipedia.org/wiki/Indonesia"
+     },
+     {
+      "ms": 1007,
+      "cpu": 1384,
+      "antre": 0,
+      "parse_html": 96,
+      "metadata": 18,
+      "bersihkan": 27,
+      "readability_turndown": 785,
+      "cadangan": 2,
+      "bahasa": 2,
+      "hash": 4,
+      "potong": 73,
+      "url": "edia.org/wiki/Climate_change"
+     }
+    ],
+    "tutup_ms": 2
+   },
+   "usd": 0.0005536116570019061,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.0004908888888888889,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.314141839742661e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.0000019913539290428164,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 11,
+   "diminta": 3,
+   "runId": "M1t8vq0Y5xX8sWI4Q",
+   "status": "SUCCEEDED",
+   "durasi_s": 2.9,
+   "mem_max_mb": 231,
+   "cu": 0.0016111111111111111,
+   "datasetId": "rlx45y5YPmPvAecCb",
+   "ok": 3,
+   "tokens_out": 2989,
+   "elapsed_ms": 1785,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 1785,
+    "robots_ms": [
+     40,
+     35,
+     0
+    ],
+    "fetch": [
+     {
+      "ms": 16,
+      "hdr": 5,
+      "body": 9,
+      "cpu": 32,
+      "kb": 1223,
+      "cl_kb": 190,
+      "enc": "gzip"
+     },
+     {
+      "ms": 830,
+      "hdr": 9,
+      "body": 820,
+      "cpu": 1324,
+      "kb": 1009,
+      "cl_kb": 153,
+      "enc": "gzip"
+     },
+     {
+      "ms": 450,
+      "hdr": 442,
+      "body": 7,
+      "cpu": 705,
+      "kb": 1315,
+      "cl_kb": 187,
+      "enc": "gzip"
+     }
+    ],
+    "uraikan": [
+     {
+      "ms": 805,
+      "cpu": 1275,
+      "antre": 0,
+      "parse_html": 137,
+      "metadata": 31,
+      "bersihkan": 14,
+      "readability_turndown": 531,
+      "cadangan": 1,
+      "bahasa": 1,
+      "hash": 3,
+      "potong": 87,
+      "url": "//id.wikipedia.org/wiki/Kopi"
+     },
+     {
+      "ms": 432,
+      "cpu": 675,
+      "antre": 0,
+      "parse_html": 55,
+      "metadata": 13,
+      "bersihkan": 6,
+      "readability_turndown": 298,
+      "cadangan": 1,
+      "bahasa": 1,
+      "hash": 2,
+      "potong": 57,
+      "url": "d.wikipedia.org/wiki/Jakarta"
+     },
+     {
+      "ms": 420,
+      "cpu": 544,
+      "antre": 0,
+      "parse_html": 58,
+      "metadata": 15,
+      "bersihkan": 7,
+      "readability_turndown": 290,
+      "cadangan": 1,
+      "bahasa": 1,
+      "hash": 2,
+      "potong": 47,
+      "url": ".wikipedia.org/wiki/Soeharto"
+     }
+    ],
+    "tutup_ms": 2
+   },
+   "usd": 0.00038395476160777944,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.0003222222222222222,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.825903594493867e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 9.499490261077881e-7,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 12,
+   "diminta": 3,
+   "runId": "dGD8YRVvoQml8lByT",
+   "status": "SUCCEEDED",
+   "durasi_s": 4.75,
+   "mem_max_mb": 327,
+   "cu": 0.002638888888888889,
+   "datasetId": "eImFdQudSfeYC74bh",
+   "ok": 3,
+   "tokens_out": 2983,
+   "elapsed_ms": 3367,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 3367,
+    "robots_ms": [
+     48,
+     42,
+     1
+    ],
+    "fetch": [
+     {
+      "ms": 47,
+      "hdr": 17,
+      "body": 27,
+      "cpu": 105,
+      "kb": 1969,
+      "cl_kb": 285,
+      "enc": "gzip"
+     },
+     {
+      "ms": 1218,
+      "hdr": 21,
+      "body": 1191,
+      "cpu": 1682,
+      "kb": 2039,
+      "cl_kb": 433,
+      "enc": "gzip"
+     },
+     {
+      "ms": 1143,
+      "hdr": 1015,
+      "body": 126,
+      "cpu": 1479,
+      "kb": 1448,
+      "cl_kb": 192,
+      "enc": "gzip"
+     }
+    ],
+    "uraikan": [
+     {
+      "ms": 1161,
+      "cpu": 1563,
+      "antre": 0,
+      "parse_html": 213,
+      "metadata": 23,
+      "bersihkan": 12,
+      "readability_turndown": 821,
+      "cadangan": 2,
+      "bahasa": 2,
+      "hash": 4,
+      "potong": 84,
+      "url": "pedia.org/wiki/Mount_Everest"
+     },
+     {
+      "ms": 1004,
+      "cpu": 1275,
+      "antre": 0,
+      "parse_html": 120,
+      "metadata": 18,
+      "bersihkan": 21,
+      "readability_turndown": 749,
+      "cadangan": 2,
+      "bahasa": 2,
+      "hash": 4,
+      "potong": 88,
+      "url": "ipedia.org/wiki/Roman_Empire"
+     },
+     {
+      "ms": 895,
+      "cpu": 1083,
+      "antre": 0,
+      "parse_html": 92,
+      "metadata": 35,
+      "bersihkan": 10,
+      "readability_turndown": 660,
+      "cadangan": 1,
+      "bahasa": 1,
+      "hash": 2,
+      "potong": 93,
+      "url": "ipedia.org/wiki/Amazon_River"
+     }
+    ],
+    "tutup_ms": 2
+   },
+   "usd": 0.0005900726963000166,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.0005277777777777778,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.560010999441147e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.0000015389174222946168,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 13,
+   "diminta": 3,
+   "runId": "vqa0fe4vPCyU2Tg9r",
+   "status": "SUCCEEDED",
+   "durasi_s": 4.358,
+   "mem_max_mb": 365,
+   "cu": 0.0024211111111111113,
+   "datasetId": "uStApcCYlHHYKUdrP",
+   "ok": 3,
+   "tokens_out": 2995,
+   "elapsed_ms": 3246,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 3246,
+    "robots_ms": [
+     36,
+     35,
+     50
+    ],
+    "fetch": [
+     {
+      "ms": 40,
+      "hdr": 24,
+      "body": 15,
+      "cpu": 110,
+      "kb": 1223,
+      "cl_kb": 190,
+      "enc": "gzip"
+     },
+     {
+      "ms": 930,
+      "hdr": 9,
+      "body": 919,
+      "cpu": 1281,
+      "kb": 2040,
+      "cl_kb": 377,
+      "enc": "gzip"
+     },
+     {
+      "ms": 2000,
+      "hdr": 13,
+      "body": 1985,
+      "cpu": 2549,
+      "kb": 2042,
+      "cl_kb": 423,
+      "enc": "gzip"
+     }
+    ],
+    "uraikan": [
+     {
+      "ms": 880,
+      "cpu": 1159,
+      "antre": 0,
+      "parse_html": 121,
+      "metadata": 16,
+      "bersihkan": 8,
+      "readability_turndown": 599,
+      "cadangan": 1,
+      "bahasa": 1,
+      "hash": 5,
+      "potong": 128,
+      "url": "//id.wikipedia.org/wiki/Kopi"
+     },
+     {
+      "ms": 1070,
+      "cpu": 1270,
+      "antre": 0,
+      "parse_html": 163,
+      "metadata": 23,
+      "bersihkan": 8,
+      "readability_turndown": 755,
+      "cadangan": 2,
+      "bahasa": 2,
+      "hash": 4,
+      "potong": 113,
+      "url": "wikipedia.org/wiki/Indonesia"
+     },
+     {
+      "ms": 1125,
+      "cpu": 1272,
+      "antre": 0,
+      "parse_html": 132,
+      "metadata": 12,
+      "bersihkan": 6,
+      "readability_turndown": 877,
+      "cadangan": 2,
+      "bahasa": 2,
+      "hash": 4,
+      "potong": 91,
+      "url": "edia.org/wiki/Climate_change"
+     }
+    ],
+    "tutup_ms": 2
+   },
+   "usd": 0.0005466214023066892,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.00048422222222222226,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.874332368373871e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.0000016117468476295472,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 14,
+   "diminta": 3,
+   "runId": "gQL5lbm1bPX2P1J1h",
+   "status": "SUCCEEDED",
+   "durasi_s": 3.484,
+   "mem_max_mb": 326,
+   "cu": 0.0019355555555555556,
+   "datasetId": "J83Wmw0uGoAztgod9",
+   "ok": 3,
+   "tokens_out": 2998,
+   "elapsed_ms": 2199,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 2199,
+    "robots_ms": [
+     58,
+     52,
+     63
+    ],
+    "fetch": [
+     {
+      "ms": 60,
+      "hdr": 7,
+      "body": 49,
+      "cpu": 116,
+      "kb": 1009,
+      "cl_kb": 153,
+      "enc": "gzip"
+     },
+     {
+      "ms": 793,
+      "hdr": 26,
+      "body": 766,
+      "cpu": 1024,
+      "kb": 1315,
+      "cl_kb": 187,
+      "enc": "gzip"
+     },
+     {
+      "ms": 1271,
+      "hdr": 4,
+      "body": 1261,
+      "cpu": 1671,
+      "kb": 1969,
+      "cl_kb": 285,
+      "enc": "gzip"
+     }
+    ],
+    "uraikan": [
+     {
+      "ms": 727,
+      "cpu": 899,
+      "antre": 0,
+      "parse_html": 162,
+      "metadata": 23,
+      "bersihkan": 15,
+      "readability_turndown": 445,
+      "cadangan": 1,
+      "bahasa": 1,
+      "hash": 2,
+      "potong": 79,
+      "url": "d.wikipedia.org/wiki/Jakarta"
+     },
+     {
+      "ms": 484,
+      "cpu": 652,
+      "antre": 0,
+      "parse_html": 80,
+      "metadata": 13,
+      "bersihkan": 21,
+      "readability_turndown": 300,
+      "cadangan": 1,
+      "bahasa": 1,
+      "hash": 2,
+      "potong": 65,
+      "url": ".wikipedia.org/wiki/Soeharto"
+     },
+     {
+      "ms": 809,
+      "cpu": 983,
+      "antre": 0,
+      "parse_html": 83,
+      "metadata": 14,
+      "bersihkan": 7,
+      "readability_turndown": 617,
+      "cadangan": 4,
+      "bahasa": 2,
+      "hash": 6,
+      "potong": 76,
+      "url": "pedia.org/wiki/Mount_Everest"
+     }
+    ],
+    "tutup_ms": 2
+   },
+   "usd": 0.0004504383541411824,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.00038711111111111113,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.53067433834076e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.0000025741755962371826,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 15,
+   "diminta": 3,
+   "runId": "26xS0MBWYHehMjlbV",
+   "status": "SUCCEEDED",
+   "durasi_s": 7.759,
+   "mem_max_mb": 327,
+   "cu": 0.004310555555555555,
+   "datasetId": "hAezmYHISnUoO5VUA",
+   "ok": 3,
+   "tokens_out": 2980,
+   "elapsed_ms": 6184,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 6184,
+    "robots_ms": [
+     66,
+     59,
+     3
+    ],
+    "fetch": [
+     {
+      "ms": 134,
+      "hdr": 40,
+      "body": 93,
+      "cpu": 165,
+      "kb": 1448,
+      "cl_kb": 192,
+      "enc": "gzip"
+     },
+     {
+      "ms": 2289,
+      "hdr": 18,
+      "body": 2268,
+      "cpu": 1838,
+      "kb": 2039,
+      "cl_kb": 433,
+      "enc": "gzip"
+     },
+     {
+      "ms": 2255,
+      "hdr": 7,
+      "body": 2246,
+      "cpu": 1672,
+      "kb": 2042,
+      "cl_kb": 423,
+      "enc": "gzip"
+     }
+    ],
+    "uraikan": [
+     {
+      "ms": 2135,
+      "cpu": 1660,
+      "antre": 0,
+      "parse_html": 266,
+      "metadata": 73,
+      "bersihkan": 15,
+      "readability_turndown": 1557,
+      "cadangan": 1,
+      "bahasa": 5,
+      "hash": 15,
+      "potong": 201,
+      "url": "ipedia.org/wiki/Amazon_River"
+     },
+     {
+      "ms": 2038,
+      "cpu": 1471,
+      "antre": 0,
+      "parse_html": 325,
+      "metadata": 70,
+      "bersihkan": 29,
+      "readability_turndown": 1495,
+      "cadangan": 4,
+      "bahasa": 9,
+      "hash": 4,
+      "potong": 101,
+      "url": "ipedia.org/wiki/Roman_Empire"
+     },
+     {
+      "ms": 1515,
+      "cpu": 1349,
+      "antre": 0,
+      "parse_html": 132,
+      "metadata": 27,
+      "bersihkan": 25,
+      "readability_turndown": 1222,
+      "cadangan": 2,
+      "bahasa": 2,
+      "hash": 4,
+      "potong": 102,
+      "url": "edia.org/wiki/Climate_change"
+     }
+    ],
+    "tutup_ms": 2
+   },
+   "usd": 0.0009252341151005693,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.0008621111111111111,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.682479918003083e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.000002354755997657776,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 16,
+   "diminta": 3,
+   "runId": "jMdSmcxdSyiXFQ7PT",
+   "status": "SUCCEEDED",
+   "durasi_s": 9.027,
+   "mem_max_mb": 292,
+   "cu": 0.005015,
+   "datasetId": "gcVFY1gX9MdnFspch",
+   "ok": 3,
+   "tokens_out": 2996,
+   "elapsed_ms": 7286,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 7286,
+    "robots_ms": [
+     85,
+     82,
+     1
+    ],
+    "fetch": [
+     {
+      "ms": 172,
+      "hdr": 23,
+      "body": 147,
+      "cpu": 147,
+      "kb": 1223,
+      "cl_kb": 190,
+      "enc": "gzip"
+     },
+     {
+      "ms": 2059,
+      "hdr": 14,
+      "body": 2037,
+      "cpu": 1477,
+      "kb": 2040,
+      "cl_kb": 377,
+      "enc": "gzip"
+     },
+     {
+      "ms": 3343,
+      "hdr": 19,
+      "body": 3323,
+      "cpu": 2135,
+      "kb": 1009,
+      "cl_kb": 153,
+      "enc": "gzip"
+     }
+    ],
+    "uraikan": [
+     {
+      "ms": 1846,
+      "cpu": 1309,
+      "antre": 0,
+      "parse_html": 224,
+      "metadata": 74,
+      "bersihkan": 14,
+      "readability_turndown": 1280,
+      "cadangan": 18,
+      "bahasa": 1,
+      "hash": 8,
+      "potong": 226,
+      "url": "//id.wikipedia.org/wiki/Kopi"
+     },
+     {
+      "ms": 3067,
+      "cpu": 1955,
+      "antre": 0,
+      "parse_html": 272,
+      "metadata": 43,
+      "bersihkan": 89,
+      "readability_turndown": 2441,
+      "cadangan": 4,
+      "bahasa": 3,
+      "hash": 16,
+      "potong": 199,
+      "url": "wikipedia.org/wiki/Indonesia"
+     },
+     {
+      "ms": 1704,
+      "cpu": 973,
+      "antre": 0,
+      "parse_html": 171,
+      "metadata": 73,
+      "bersihkan": 25,
+      "readability_turndown": 1319,
+      "cadangan": 1,
+      "bahasa": 1,
+      "hash": 2,
+      "potong": 113,
+      "url": "d.wikipedia.org/wiki/Jakarta"
+     }
+    ],
+    "tutup_ms": 2
+   },
+   "usd": 0.0010655906134396792,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.0010030000000000002,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.505062967538834e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.0000018401071429252626,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 17,
+   "diminta": 3,
+   "runId": "WDdgYi2et9lkkq1wk",
+   "status": "SUCCEEDED",
+   "durasi_s": 9.515,
+   "mem_max_mb": 320,
+   "cu": 0.005286111111111111,
+   "datasetId": "KQPPeZTGKjgrQ28gg",
+   "ok": 3,
+   "tokens_out": 2999,
+   "elapsed_ms": 7697,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 7697,
+    "robots_ms": [
+     58,
+     58,
+     57
+    ],
+    "fetch": [
+     {
+      "ms": 165,
+      "hdr": 10,
+      "body": 154,
+      "cpu": 152,
+      "kb": 1315,
+      "cl_kb": 187,
+      "enc": "gzip"
+     },
+     {
+      "ms": 1375,
+      "hdr": 5,
+      "body": 1367,
+      "cpu": 1085,
+      "kb": 1969,
+      "cl_kb": 285,
+      "enc": "gzip"
+     },
+     {
+      "ms": 3055,
+      "hdr": 22,
+      "body": 3029,
+      "cpu": 2546,
+      "kb": 2039,
+      "cl_kb": 433,
+      "enc": "gzip"
+     }
+    ],
+    "uraikan": [
+     {
+      "ms": 1206,
+      "cpu": 930,
+      "antre": 0,
+      "parse_html": 383,
+      "metadata": 109,
+      "bersihkan": 34,
+      "readability_turndown": 594,
+      "cadangan": 1,
+      "bahasa": 1,
+      "hash": 3,
+      "potong": 82,
+      "url": ".wikipedia.org/wiki/Soeharto"
+     },
+     {
+      "ms": 1669,
+      "cpu": 1451,
+      "antre": 0,
+      "parse_html": 171,
+      "metadata": 51,
+      "bersihkan": 63,
+      "readability_turndown": 1259,
+      "cadangan": 2,
+      "bahasa": 2,
+      "hash": 14,
+      "potong": 106,
+      "url": "pedia.org/wiki/Mount_Everest"
+     },
+     {
+      "ms": 4370,
+      "cpu": 2030,
+      "antre": 1,
+      "parse_html": 287,
+      "metadata": 36,
+      "bersihkan": 19,
+      "readability_turndown": 3329,
+      "cadangan": 2,
+      "bahasa": 103,
+      "hash": 28,
+      "potong": 567,
+      "url": "ipedia.org/wiki/Roman_Empire"
+     }
+    ],
+    "tutup_ms": 48
+   },
+   "usd": 0.00010906072223186493,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.0010572222222222222,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.538124918937684e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.0000023212283849716187,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 18,
+   "diminta": 3,
+   "runId": "1kuk78oaK7dv5sfWJ",
+   "status": "SUCCEEDED",
+   "durasi_s": 7.074,
+   "mem_max_mb": 321,
+   "cu": 0.00393,
+   "datasetId": "aoA7UQKO1zcF9LSL1",
+   "ok": 3,
+   "tokens_out": 2998,
+   "elapsed_ms": 5557,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 5557,
+    "robots_ms": [
+     42,
+     52,
+     46
+    ],
+    "fetch": [
+     {
+      "ms": 139,
+      "hdr": 6,
+      "body": 131,
+      "cpu": 154,
+      "kb": 1448,
+      "cl_kb": 192,
+      "enc": "gzip"
+     },
+     {
+      "ms": 1905,
+      "hdr": 9,
+      "body": 1894,
+      "cpu": 1655,
+      "kb": 2040,
+      "cl_kb": 377,
+      "enc": "gzip"
+     },
+     {
+      "ms": 3600,
+      "hdr": 9,
+      "body": 3588,
+      "cpu": 3079,
+      "kb": 2042,
+      "cl_kb": 423,
+      "enc": "gzip"
+     }
+    ],
+    "uraikan": [
+     {
+      "ms": 1751,
+      "cpu": 1483,
+      "antre": 0,
+      "parse_html": 272,
+      "metadata": 22,
+      "bersihkan": 24,
+      "readability_turndown": 1233,
+      "cadangan": 1,
+      "bahasa": 1,
+      "hash": 6,
+      "potong": 191,
+      "url": "ipedia.org/wiki/Amazon_River"
+     },
+     {
+      "ms": 1674,
+      "cpu": 1385,
+      "antre": 0,
+      "parse_html": 231,
+      "metadata": 19,
+      "bersihkan": 16,
+      "readability_turndown": 1153,
+      "cadangan": 3,
+      "bahasa": 3,
+      "hash": 5,
+      "potong": 244,
+      "url": "wikipedia.org/wiki/Indonesia"
+     },
+     {
+      "ms": 1814,
+      "cpu": 1521,
+      "antre": 0,
+      "parse_html": 239,
+      "metadata": 43,
+      "bersihkan": 14,
+      "readability_turndown": 1390,
+      "cadangan": 2,
+      "bahasa": 2,
+      "hash": 4,
+      "potong": 120,
+      "url": "edia.org/wiki/Climate_change"
+     }
+    ],
+    "tutup_ms": 2
+   },
+   "usd": 0.0008444031458199027,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.0007860000000000001,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.40494579076767e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.0000022767111659049987,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 19,
+   "diminta": 3,
+   "runId": "I6U1GPj9BlpxNke5J",
+   "status": "SUCCEEDED",
+   "durasi_s": 7.282,
+   "mem_max_mb": 262,
+   "cu": 0.004045555555555556,
+   "datasetId": "OJsQDuaJUvQHxJN5i",
+   "ok": 3,
+   "tokens_out": 2989,
+   "elapsed_ms": 4610,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 4610,
+    "robots_ms": [
+     60,
+     51,
+     0
+    ],
+    "fetch": [
+     {
+      "ms": 163,
+      "hdr": 20,
+      "body": 141,
+      "cpu": 159,
+      "kb": 1009,
+      "cl_kb": 153,
+      "enc": "gzip"
+     },
+     {
+      "ms": 1668,
+      "hdr": 10,
+      "body": 1656,
+      "cpu": 1287,
+      "kb": 1223,
+      "cl_kb": 190,
+      "enc": "gzip"
+     },
+     {
+      "ms": 2047,
+      "hdr": 5,
+      "body": 2040,
+      "cpu": 1196,
+      "kb": 1315,
+      "cl_kb": 187,
+      "enc": "gzip"
+     }
+    ],
+    "uraikan": [
+     {
+      "ms": 1499,
+      "cpu": 1121,
+      "antre": 0,
+      "parse_html": 174,
+      "metadata": 46,
+      "bersihkan": 40,
+      "readability_turndown": 1057,
+      "cadangan": 1,
+      "bahasa": 1,
+      "hash": 2,
+      "potong": 177,
+      "url": "d.wikipedia.org/wiki/Jakarta"
+     },
+     {
+      "ms": 2021,
+      "cpu": 1177,
+      "antre": 0,
+      "parse_html": 241,
+      "metadata": 105,
+      "bersihkan": 114,
+      "readability_turndown": 1393,
+      "cadangan": 5,
+      "bahasa": 2,
+      "hash": 13,
+      "potong": 148,
+      "url": "//id.wikipedia.org/wiki/Kopi"
+     },
+     {
+      "ms": 781,
+      "cpu": 690,
+      "antre": 0,
+      "parse_html": 145,
+      "metadata": 38,
+      "bersihkan": 23,
+      "readability_turndown": 520,
+      "cadangan": 1,
+      "bahasa": 1,
+      "hash": 2,
+      "potong": 51,
+      "url": ".wikipedia.org/wiki/Soeharto"
+     }
+    ],
+    "tutup_ms": 2
+   },
+   "usd": 0.0008710514285630651,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.0008091111111111111,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.882714271545411e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.000001152046024799347,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  }
+ ]
+}

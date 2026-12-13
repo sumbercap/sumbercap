@@ -57,4 +57,13 @@ describe("pemotong dan penilai", () => {
     expect(sel.map((c) => c.chunk.index)).toEqual([0, 2]);
     expect(sel.reduce((s, c) => s + c.chunk.tokens, 0)).toBeLessThanOrEqual(200);
   });
+  it("setiap halaman mempertahankan potongan terbaiknya walau mirip halaman lain (kasus Badak jawa)", () => {
+    const mirip = "Rentang waktu Pliosen Akhir hingga kini deretan skala geologi Prakambrium Kambrium Ordovisium Silur Devon Karbon Perm Trias Jura Kapur Paleogen Neogen Kuarter tabel info spesies.";
+    const mk = (pageIdx: number, index: number, text: string): Candidate => ({ pageIdx, score: null, chunk: { index, text, headingPath: [], tokens: 40 } });
+    const sel = selectChunks([mk(0, 0, mirip), mk(1, 0, mirip), mk(1, 1, "Isi lain halaman kedua yang berbeda total dari yang pertama mengenai habitat dan perilaku satwa.")], 3000);
+    expect(sel.filter((c) => c.pageIdx === 1).length).toBeGreaterThanOrEqual(1);
+    expect(sel.filter((c) => c.pageIdx === 0).length).toBe(1);
+    const dua = selectChunks([mk(0, 0, mirip), mk(0, 1, mirip)], 3000);
+    expect(dua.length).toBe(1); // duplikat dalam putaran kedua tetap dibuang
+  });
 });

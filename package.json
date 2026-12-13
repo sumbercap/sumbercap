@@ -17,7 +17,11 @@
     "check": "npm run build && npm run typecheck && npm test && npm run audit:deps",
     "korpus:ambil": "npm run build && node bench/harness/ambil-korpus.mjs",
     "korpus:ukur": "npm run build && node bench/harness/ukur-korpus.mjs",
-    "korpus:semua": "npm run korpus:ukur && npm run korpus:ukur -- --pertanyaan=questions-holdout"
+    "korpus:semua": "npm run korpus:ukur && npm run korpus:ukur -- --pertanyaan=questions-holdout",
+    "biaya:ukur": "node bench/harness/ukur-biaya.mjs",
+    "biaya:rinci": "node bench/harness/rinci-biaya.mjs",
+    "halaman:periksa": "npm run build && node bench/harness/periksa-halaman.mjs",
+    "ketahanan": "npm run build && node --expose-gc bench/harness/ketahanan.mjs"
   },
   "devDependencies": {
     "@types/node": "24.19.4",

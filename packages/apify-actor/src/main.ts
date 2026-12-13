@@ -1,5 +1,5 @@
 import { Actor, log } from "apify";
-import { research, ResearchError } from "sumbercap";
+import { research, ResearchError, type TraceEvent } from "sumbercap";
 
 /** Nama event penagihan. Harga ditetapkan di Console Apify (G5), bukan di kode. */
 const EVENT = "research-package";
@@ -8,7 +8,8 @@ await Actor.init();
 try {
   const raw = (await Actor.getInput<Record<string, unknown>>()) ?? {};
   // Key penyedia hanya dari masukan rahasia pengguna, tidak pernah dari variabel lingkungan milik kita.
-  const { tavily_api_key: tavilyKey, ...input } = raw;
+  const { tavily_api_key: tavilyKey, _trace: trace, ...input } = raw;
+  const events: TraceEvent[] = [];
   const env = typeof tavilyKey === "string" && tavilyKey ? { TAVILY_API_KEY: tavilyKey } : {};
 
   // Batas biaya per run (maxTotalChargeUsd) dijaga Apify. Bila tidak muat satu paket, jangan bekerja.
@@ -17,8 +18,8 @@ try {
     throw new ResearchError("BUDGET_EXHAUSTED", "Batas biaya maksimum run (maxTotalChargeUsd) terlalu kecil untuk satu paket riset.");
   }
 
-  const out = await research(input, { env });
-  await Actor.pushData(out);
+  const out = await research(input, { env, ...(trace === true ? { trace: (e: TraceEvent) => events.push(e) } : {}) });
+  await Actor.pushData(trace === true ? { ...out, trace: events } : out);
 
   // Tagih hanya setelah hasil tertulis, dan hanya bila ada halaman yang benar-benar terbaca.
   if (out.results.some((r) => r.status === "ok")) {

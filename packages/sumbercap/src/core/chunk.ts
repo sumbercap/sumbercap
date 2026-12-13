@@ -182,9 +182,9 @@ export function selectChunks(cands: Candidate[], budgetTokens: number): Candidat
   const chosen: Candidate[] = [];
   const prints: Set<string>[] = [];
   let used = 0;
-  const take = (c: Candidate, allowTruncate: boolean): boolean => {
+  const take = (c: Candidate, allowTruncate: boolean, dedupe: boolean): boolean => {
     const fp = shingles(c.chunk.text);
-    if (prints.some((p) => jaccard(p, fp) >= 0.8)) return false;
+    if (dedupe && prints.some((p) => jaccard(p, fp) >= 0.8)) return false;
     let cand = c;
     if (used + c.chunk.tokens > budgetTokens) {
       const room = budgetTokens - used;
@@ -201,11 +201,11 @@ export function selectChunks(cands: Candidate[], budgetTokens: number): Candidat
   for (const c of ranked) {
     if (seenPages.has(c.pageIdx)) continue;
     seenPages.add(c.pageIdx);
-    take(c, chosen.length === 0);
+    take(c, chosen.length === 0, false); // setiap halaman mempertahankan potongan terbaiknya, walau mirip halaman lain
   }
   for (const c of ranked) {
     if (chosen.some((x) => x.pageIdx === c.pageIdx && x.chunk.index === c.chunk.index)) continue;
-    take(c, false);
+    take(c, false, true);
   }
   return chosen.sort((a, b) => a.pageIdx - b.pageIdx || a.chunk.index - b.chunk.index);
 }

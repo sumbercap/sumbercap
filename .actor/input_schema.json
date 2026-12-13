@@ -105,6 +105,13 @@
       "type": "string",
       "description": "content_hash dari panggilan sebelumnya untuk mengisi 'changed' (satu halaman saja).",
       "editor": "textfield"
+    },
+    "_trace": {
+      "title": "Trace timing (internal)",
+      "type": "boolean",
+      "description": "Internal measurement flag: adds per-stage timing to the output item. Leave off.",
+      "default": false,
+      "editor": "checkbox"
     }
   },
   "required": []

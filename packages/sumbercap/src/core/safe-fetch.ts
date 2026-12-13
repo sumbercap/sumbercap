@@ -3,7 +3,7 @@ import type { LookupFunction } from "node:net";
 import zlib from "node:zlib";
 import { pipeline } from "node:stream/promises";
 import type { Transform } from "node:stream";
-import { Agent, request } from "undici";
+import { Agent, request, type Dispatcher } from "undici";
 import ipaddr from "ipaddr.js";
 import { ResearchError } from "./errors.js";
 
@@ -39,6 +39,8 @@ export interface SafeFetcherOptions {
   headersTimeoutMs?: number;
   bodyTimeoutMs?: number;
   totalTimeoutMs?: number;
+  /** Hanya untuk uji (mis. MockAgent). Mengganti Agent bawaan; pemeriksaan alamat tetap berlaku. */
+  dispatcher?: Dispatcher;
 }
 
 export interface FetchedPage {
@@ -47,6 +49,8 @@ export interface FetchedPage {
   contentType: string;
   body: string;
   truncated: boolean;
+  /** Hanya untuk pengukuran: waktu sampai header, waktu membaca isi, pengodean, dan Content-Length. */
+  timings?: { headersMs: number; bodyMs: number; encoding: string; contentLength: number | null };
 }
 
 /** Menutup isi respons tanpa melempar galat tak tertangkap (undici memancarkan AbortError saat destroy). */
@@ -59,8 +63,8 @@ const REDIRECT = new Set([301, 302, 303, 307, 308]);
 const HTML_TYPES = ["text/html", "application/xhtml+xml", "text/plain"];
 
 export class SafeFetcher {
-  private readonly o: Required<SafeFetcherOptions>;
-  private readonly agent: Agent;
+  private readonly o: Required<Omit<SafeFetcherOptions, "dispatcher">>;
+  private readonly agent: Dispatcher;
 
   constructor(opts: SafeFetcherOptions = {}) {
     this.o = {
@@ -88,7 +92,7 @@ export class SafeFetcher {
         else cb(null, first.address, first.family);
       });
     };
-    this.agent = new Agent({ connect: { timeout: this.o.connectTimeoutMs, lookup } });
+    this.agent = opts.dispatcher ?? new Agent({ connect: { timeout: this.o.connectTimeoutMs, lookup } });
   }
 
   async close(): Promise<void> { await this.agent.close(); }
@@ -117,6 +121,7 @@ export class SafeFetcher {
     let current = this.validateUrl(url);
     try {
       for (let hop = 0; hop <= this.o.maxRedirects; hop++) {
+        const tReq = performance.now();
         const res = await request(current, {
           method: "GET",
           dispatcher: this.agent,
@@ -136,6 +141,7 @@ export class SafeFetcher {
           current = this.validateUrl(new URL(loc, current).toString());
           continue;
         }
+        const headersMs = Math.round(performance.now() - tReq);
         const contentType = String(res.headers["content-type"] ?? "").toLowerCase();
         const mime = contentType.split(";")[0]?.trim() ?? "";
         if (res.statusCode >= 400) {
@@ -146,8 +152,14 @@ export class SafeFetcher {
           discard(res.body);
           throw new FetchError("UNSUPPORTED_CONTENT", `Jenis isi tidak didukung: ${mime || "(kosong)"}`, res.statusCode);
         }
+        const tBody = performance.now();
         const { buffer, truncated } = await this.readBody(res.body, String(res.headers["content-encoding"] ?? ""), maxBytes);
-        return { finalUrl: current.toString(), status: res.statusCode, contentType, body: decodeBody(buffer, contentType), truncated };
+        const bodyMs = Math.round(performance.now() - tBody);
+        const cl = Number(res.headers["content-length"]);
+        return {
+          finalUrl: current.toString(), status: res.statusCode, contentType, body: decodeBody(buffer, contentType), truncated,
+          timings: { headersMs, bodyMs, encoding: String(res.headers["content-encoding"] ?? ""), contentLength: Number.isFinite(cl) ? cl : null },
+        };
       }
       throw new FetchError("FETCH_FAILED", "Terlalu banyak pengalihan.");
     } catch (e) {

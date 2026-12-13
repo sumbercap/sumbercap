@@ -17,7 +17,29 @@ export interface PageFetcher {
   close?(): Promise<void>;
 }
 
+export interface TraceEvent {
+  /** Milidetik sejak research() dimulai. */
+  t: number;
+  ev: "mulai" | "robots" | "fetch" | "uraikan" | "tutup" | "selesai";
+  url?: string;
+  ms?: number;
+  /** Lama antre menunggu giliran penguraian (hanya untuk ev = uraikan). */
+  antre_ms?: number;
+  bytes?: number;
+  /** Waktu CPU proses selama tahap ini (user + sistem, ms). Jauh lebih kecil dari `ms` berarti proses terhenti, bukan sibuk. */
+  cpu_ms?: number;
+  /** Rincian tahap penguraian (ms per tahap) dan waktu pemotongan. */
+  rinci?: Record<string, number>;
+  /** Rincian fetch: waktu sampai header, waktu membaca isi, pengodean. */
+  hdr_ms?: number;
+  body_ms?: number;
+  enc?: string;
+  cl?: number | null;
+}
+
 export interface ResearchDeps {
+  /** Pelacak waktu per tahap. Hanya untuk pengukuran; tidak memengaruhi hasil. */
+  trace?: (e: TraceEvent) => void;
   env?: ProviderEnv;
   /** Mengganti penyedia hasil konfigurasi env (dipakai uji). */
   providers?: SearchProvider[];
@@ -38,11 +60,14 @@ export async function research(raw: unknown, deps: ResearchDeps = {}): Promise<R
   const input = resolveInput(parsed.data);
   const budget = new Budget(input.max_searches, input.max_pages, input.timeout_ms);
   const signal = AbortSignal.timeout(input.timeout_ms);
+  const T0 = performance.now();
+  const tr = (e: Omit<TraceEvent, "t">): void => deps.trace?.({ t: Math.round(performance.now() - T0), ...e });
+  tr({ ev: "mulai" });
   const retrievedAt = (deps.now ?? (() => new Date()))().toISOString();
   const warnings: Warning[] = [];
   let stopped: StoppedReason = "completed";
 
-  const finish = (results: PageResult[], tokensOut: number): ResearchOutput => ({
+  const finish = (results: PageResult[], tokensOut: number): ResearchOutput => (tr({ ev: "selesai" }), {
     query: input.query ?? null,
     results,
     usage: { searches: budget.searches, pages: budget.pages, tokens_out: tokensOut, cost_usd: null, elapsed_ms: budget.elapsedMs() },
@@ -110,6 +135,10 @@ export async function research(raw: unknown, deps: ResearchDeps = {}): Promise<R
     return l;
   };
 
+  // Penguraian halaman menyita CPU dan memori. Dijalankan satu per satu, dengan pemeriksaan batas waktu
+  // sebelum tiap halaman, supaya batas waktu benar-benar berlaku dan puncak memori tidak menumpuk.
+  const cpuLimit = pLimit(1);
+
   const processPage = async (url: string, i: number): Promise<Processed> => {
     const base: PageResult = {
       source_index: i + 1, url, final_url: null, title: null, published: null, retrieved_at: retrievedAt,
@@ -121,13 +150,40 @@ export async function research(raw: unknown, deps: ResearchDeps = {}): Promise<R
     if (budget.expired()) return fail("skipped_budget", "BUDGET_EXHAUSTED", true);
     if (!budget.reservePage()) return fail("skipped_budget", "BUDGET_EXHAUSTED");
     try {
+      const tR = performance.now();
       if (robots && !(await robots.isAllowed(url, signal))) return fail("robots_disallowed");
+      tr({ ev: "robots", url, ms: Math.round(performance.now() - tR) });
+      const tF = performance.now();
+      const cF = process.cpuUsage();
       const page = await fetcher.fetchPage(url, signal);
-      const ex = extractPage(page.body);
+      const uF = process.cpuUsage(cF);
+      tr({
+        ev: "fetch", url, ms: Math.round(performance.now() - tF), bytes: page.body.length, cpu_ms: Math.round((uF.user + uF.system) / 1000),
+        ...(page.timings ? { hdr_ms: page.timings.headersMs, body_ms: page.timings.bodyMs, enc: page.timings.encoding, cl: page.timings.contentLength } : {}),
+      });
+      if (budget.expired()) return fail("skipped_budget", "BUDGET_EXHAUSTED", true);
+      const tQ = performance.now();
+      const parsed = await cpuLimit(async () => {
+        const antre = Math.round(performance.now() - tQ);
+        await new Promise<void>((r) => setImmediate(r)); // beri kesempatan pewaktu berjalan
+        if (budget.expired()) return "habis" as const;
+        const tU = performance.now();
+        const cU = process.cpuUsage();
+        const rinci: Record<string, number> = {};
+        const ex = extractPage(page.body, deps.trace ? { onPhase: (n, ms) => { rinci[n] = ms; } } : {});
+        const tK = performance.now();
+        const chunks = ex ? splitIntoChunks(ex.markdown) : [];
+        const uU = process.cpuUsage(cU);
+        rinci["potong"] = Math.round(performance.now() - tK);
+        tr({ ev: "uraikan", url, ms: Math.round(performance.now() - tU), antre_ms: antre, cpu_ms: Math.round((uU.user + uU.system) / 1000), rinci });
+        return { ex, chunks };
+      });
+      if (parsed === "habis") return fail("skipped_budget", "BUDGET_EXHAUSTED", true);
+      const { ex, chunks } = parsed;
       if (!ex) return { result: { ...base, final_url: page.finalUrl, status: "empty", error_code: "EXTRACTION_EMPTY" }, chunks: [], skippedForTime: false };
       return {
         result: { ...base, final_url: page.finalUrl, title: ex.title, published: ex.published, language: ex.language, content_hash: ex.contentHash },
-        chunks: splitIntoChunks(ex.markdown),
+        chunks,
         skippedForTime: false,
       };
     } catch (e) {
@@ -141,7 +197,9 @@ export async function research(raw: unknown, deps: ResearchDeps = {}): Promise<R
   try {
     processed = await Promise.all(urls.map((u, i) => globalLimit(() => hostLimit(u)(() => processPage(u, i)))));
   } finally {
+    const tC = performance.now();
     await ownFetcher?.close();
+    tr({ ev: "tutup", ms: Math.round(performance.now() - tC) });
   }
   if (processed.some((p) => p.skippedForTime) || (budget.expired() && processed.some((p) => p.result.error_code === "TIMEOUT"))) {
     stopped = "timeout";

@@ -1,4 +1,4 @@
-export { research, type ResearchDeps, type PageFetcher } from "./research.js";
+export { research, type ResearchDeps, type PageFetcher, type TraceEvent } from "./research.js";
 export { InputShape, InputSchema, resolveInput, type ParsedInput, type ResolvedInput } from "./schema.js";
 export { ResearchError, type ErrorCode } from "./errors.js";
 export { NOTICE, type ResearchOutput, type PageResult, type Chunk, type Usage, type StoppedReason, type PageStatus, type Warning } from "./types.js";

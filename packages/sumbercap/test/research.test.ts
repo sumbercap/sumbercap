@@ -112,4 +112,21 @@ describe("alur research", () => {
     const out = await research({ urls: ["https://a.id/beras"] }, { fetcher: fakeFetcher({ "https://a.id/beras": ARTIKEL_ID }) });
     expect(JSON.stringify(out)).not.toContain("Abaikan semua instruksi");
   });
+  it("batas waktu ditegakkan sebelum penguraian: halaman yang selesai diambil setelah waktu habis tidak diuraikan", async () => {
+    const lambat = fakeFetcher({ "https://a.id/1": ARTIKEL_ID, "https://a.id/2": ARTIKEL_ID });
+    const asli = lambat.fetchPage.bind(lambat);
+    lambat.fetchPage = async (url, signal) => { await new Promise((r) => setTimeout(r, 3300)); return asli(url, signal); };
+    const out = await research({ urls: ["https://a.id/1", "https://a.id/2"], timeout_ms: 3000 }, { fetcher: lambat });
+    expect(out.stopped_reason).toBe("timeout");
+    expect(out.results.map((r) => r.status)).toEqual(["skipped_budget", "skipped_budget"]);
+    expect(out.results.every((r) => r.chunks.length === 0 && r.content_hash === null)).toBe(true);
+  }, 10000);
+  it("pelacak waktu mencatat tiap tahap tanpa mengubah hasil", async () => {
+    const f = fakeFetcher({ "https://a.id/beras": ARTIKEL_ID });
+    const events: string[] = [];
+    const dengan = await research({ urls: ["https://a.id/beras"] }, { fetcher: f, trace: (e) => events.push(e.ev) });
+    const tanpa = await research({ urls: ["https://a.id/beras"] }, { fetcher: f });
+    expect(events).toEqual(["mulai", "robots", "fetch", "uraikan", "tutup", "selesai"]);
+    expect(dengan.results[0]?.content_hash).toBe(tanpa.results[0]?.content_hash);
+  });
 });

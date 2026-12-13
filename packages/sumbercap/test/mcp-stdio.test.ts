@@ -7,20 +7,30 @@ const MAIN = fileURLToPath(new URL("../dist/cli/main.js", import.meta.url));
 
 interface Rpc { id?: number; result?: { tools?: { name: string; inputSchema: { properties: Record<string, unknown> } }[]; isError?: boolean; content?: { text: string }[]; serverInfo?: { name: string } } }
 
-async function session(calls: object[]): Promise<Map<number, Rpc>> {
+async function session(calls: ({ id: number } & Record<string, unknown>)[]): Promise<Map<number, Rpc>> {
   const p = spawn("node", [MAIN, "serve", "--stdio"], { stdio: ["pipe", "pipe", "pipe"], env: { PATH: process.env["PATH"] ?? "" } });
   let buf = "";
   p.stdout.on("data", (d) => { buf += String(d); });
   const send = (o: object): void => { p.stdin.write(`${JSON.stringify(o)}\n`); };
+  const diterima = (): Map<number, Rpc> => {
+    const out = new Map<number, Rpc>();
+    for (const l of buf.split("\n")) {
+      if (!l.trim()) continue;
+      try { const j = JSON.parse(l) as Rpc; if (j.id !== undefined) out.set(j.id, j); } catch { /* baris belum lengkap */ }
+    }
+    return out;
+  };
+  const tunggu = async (ids: number[]): Promise<void> => {
+    const batas = Date.now() + 8000;
+    while (Date.now() < batas && !ids.every((id) => diterima().has(id))) await new Promise((r) => setTimeout(r, 25));
+  };
   send({ jsonrpc: "2.0", id: 1, method: "initialize", params: { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "uji", version: "0" } } });
-  await new Promise((r) => setTimeout(r, 400));
+  await tunggu([1]);
   send({ jsonrpc: "2.0", method: "notifications/initialized" });
   for (const c of calls) send(c);
-  await new Promise((r) => setTimeout(r, 800));
+  await tunggu(calls.map((c) => c.id));
   p.kill();
-  const out = new Map<number, Rpc>();
-  for (const l of buf.trim().split("\n")) { const j = JSON.parse(l) as Rpc; if (j.id !== undefined) out.set(j.id, j); }
-  return out;
+  return diterima();
 }
 
 describe("server MCP lewat stdio (butuh `npm run build`)", () => {

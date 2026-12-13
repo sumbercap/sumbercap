@@ -1,0 +1,1206 @@
+{
+ "memori_mb": 512,
+ "aktor": "steven_oktavian~sumbercap",
+ "run": [
+  {
+   "skenario": "berat3",
+   "i": 0,
+   "diminta": 3,
+   "runId": "4YklLoAP3zgtHCu9S",
+   "status": "SUCCEEDED",
+   "durasi_s": 5.624,
+   "mem_max_mb": 255,
+   "cu": 0.0007811111111111111,
+   "datasetId": "CE6IaN2rgevsjCpn9",
+   "ok": 3,
+   "tokens_out": 2996,
+   "elapsed_ms": 2507,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 2507,
+    "robots_ms": [
+     95,
+     89,
+     0
+    ],
+    "fetch_ms": [
+     24,
+     1320,
+     616
+    ],
+    "fetch_kb": [
+     2040,
+     1223,
+     1009
+    ],
+    "uraikan_ms": [
+     1283,
+     597,
+     424
+    ],
+    "antre_ms": [
+     0,
+     0,
+     0
+    ],
+    "tutup_ms": 2
+   },
+   "usd": 0.00021826680123640432,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.00015622222222222223,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.325317710638047e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.0000013120472431182863,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 1,
+   "diminta": 3,
+   "runId": "LWA08wUSGWWkKncu6",
+   "status": "SUCCEEDED",
+   "durasi_s": 37.076,
+   "mem_max_mb": 301,
+   "cu": 0.005149444444444444,
+   "datasetId": "iA7HD0ejfIyRVcRcR",
+   "ok": 3,
+   "tokens_out": 2999,
+   "elapsed_ms": 33468,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 33468,
+    "robots_ms": [
+     66,
+     63,
+     64
+    ],
+    "fetch_ms": [
+     84,
+     1982,
+     12104
+    ],
+    "fetch_kb": [
+     1969,
+     2039,
+     1315
+    ],
+    "uraikan_ms": [
+     1871,
+     2248,
+     20395
+    ],
+    "antre_ms": [
+     0,
+     0,
+     0
+    ],
+    "tutup_ms": 1
+   },
+   "usd": 0.0010967903616958194,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.001029888888888889,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.45244324207306e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.000006156228482723237,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 2,
+   "diminta": 3,
+   "runId": "65n8kaT2wS5uSgwaW",
+   "status": "SUCCEEDED",
+   "durasi_s": 6.873,
+   "mem_max_mb": 284,
+   "cu": 0.0009545833333333333,
+   "datasetId": "WDghEYgeYdafq0UEQ",
+   "ok": 3,
+   "tokens_out": 2998,
+   "elapsed_ms": 3380,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 3380,
+    "robots_ms": [
+     37,
+     47,
+     42
+    ],
+    "fetch_ms": [
+     15,
+     1015,
+     2200
+    ],
+    "fetch_kb": [
+     1448,
+     2042,
+     2040
+    ],
+    "uraikan_ms": [
+     984,
+     1167,
+     1078
+    ],
+    "antre_ms": [
+     0,
+     0,
+     0
+    ],
+    "tutup_ms": 1
+   },
+   "usd": 0.00025441978996495405,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.00019091666666666668,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.234979420900345e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.0000027796253561973575,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 3,
+   "diminta": 3,
+   "runId": "qiNoQdyCIkdhi6aMk",
+   "status": "SUCCEEDED",
+   "durasi_s": 37.758,
+   "mem_max_mb": 180,
+   "cu": 0.005244166666666667,
+   "datasetId": "hVAR7IhjJLg6m7AMs",
+   "ok": 3,
+   "tokens_out": 2989,
+   "elapsed_ms": 35925,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 35925,
+    "robots_ms": [
+     38,
+     32,
+     0
+    ],
+    "fetch_ms": [
+     15,
+     880,
+     10509
+    ],
+    "fetch_kb": [
+     1223,
+     1009,
+     1315
+    ],
+    "uraikan_ms": [
+     860,
+     594,
+     23499
+    ],
+    "antre_ms": [
+     0,
+     0,
+     0
+    ],
+    "tutup_ms": 1
+   },
+   "usd": 0.001115900162463387,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.0010488333333333335,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.81891867518425e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.000006284937262535096,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 4,
+   "diminta": 3,
+   "runId": "wQyuOXfZntD7ampZS",
+   "status": "SUCCEEDED",
+   "durasi_s": 4.52,
+   "mem_max_mb": 311,
+   "cu": 0.0006277777777777778,
+   "datasetId": "q5kFhjGhgtT0VMV0D",
+   "ok": 3,
+   "tokens_out": 2983,
+   "elapsed_ms": 3358,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 3358,
+    "robots_ms": [
+     53,
+     48,
+     0
+    ],
+    "fetch_ms": [
+     24,
+     1228,
+     1039
+    ],
+    "fetch_kb": [
+     1969,
+     2039,
+     1448
+    ],
+    "uraikan_ms": [
+     1196,
+     1011,
+     983
+    ],
+    "antre_ms": [
+     0,
+     0,
+     0
+    ],
+    "tutup_ms": 1
+   },
+   "usd": 0.00018836172360512946,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.00012555555555555557,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.455237209796906e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.0000020606443285942077,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 5,
+   "diminta": 3,
+   "runId": "fweEMVB9oVJ8zdxGU",
+   "status": "SUCCEEDED",
+   "durasi_s": 6.675,
+   "mem_max_mb": 292,
+   "cu": 0.0009270833333333334,
+   "datasetId": "pLfy6LGVebgSRy01D",
+   "ok": 3,
+   "tokens_out": 2995,
+   "elapsed_ms": 3224,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 3224,
+    "robots_ms": [
+     59,
+     58,
+     78
+    ],
+    "fetch_ms": [
+     41,
+     1365,
+     2417
+    ],
+    "fetch_kb": [
+     2040,
+     2042,
+     1223
+    ],
+    "uraikan_ms": [
+     1328,
+     1035,
+     665
+    ],
+    "antre_ms": [
+     0,
+     0,
+     0
+    ],
+    "tutup_ms": 2
+   },
+   "usd": 0.0002479584322373073,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.00018541666666666668,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.7858567237854e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.000001763179898262024,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 6,
+   "diminta": 3,
+   "runId": "ttZde6H7QuAyeVDZS",
+   "status": "SUCCEEDED",
+   "durasi_s": 39.792,
+   "mem_max_mb": 208,
+   "cu": 0.005526666666666667,
+   "datasetId": "tXEEi4daOzAZxf6P4",
+   "ok": 3,
+   "tokens_out": 2998,
+   "elapsed_ms": 38014,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 38013,
+    "robots_ms": [
+     39,
+     33,
+     38
+    ],
+    "fetch_ms": [
+     16,
+     1149,
+     11569
+    ],
+    "fetch_kb": [
+     1969,
+     1009,
+     1315
+    ],
+    "uraikan_ms": [
+     1121,
+     457,
+     25517
+    ],
+    "antre_ms": [
+     0,
+     0,
+     0
+    ],
+    "tutup_ms": 82
+   },
+   "usd": 0.001173032344227036,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.0011053333333333334,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.539521902799607e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.000006945058703422547,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 7,
+   "diminta": 3,
+   "runId": "99IfCPubgBQWH0Z32",
+   "status": "SUCCEEDED",
+   "durasi_s": 4.838,
+   "mem_max_mb": 277,
+   "cu": 0.0006719444444444444,
+   "datasetId": "eaKcZUmBXd4p8VH4X",
+   "ok": 3,
+   "tokens_out": 2980,
+   "elapsed_ms": 3634,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 3634,
+    "robots_ms": [
+     41,
+     33,
+     1
+    ],
+    "fetch_ms": [
+     29,
+     1086,
+     1256
+    ],
+    "fetch_kb": [
+     1448,
+     2039,
+     2042
+    ],
+    "uraikan_ms": [
+     1046,
+     1228,
+     1200
+    ],
+    "antre_ms": [
+     0,
+     0,
+     0
+    ],
+    "tutup_ms": 1
+   },
+   "usd": 0.00019710588280194338,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.0001343888888888889,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.519032806158066e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.0000019650906324386597,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 8,
+   "diminta": 3,
+   "runId": "HD4NBy28iAmrkF0d8",
+   "status": "SUCCEEDED",
+   "durasi_s": 3.763,
+   "mem_max_mb": 272,
+   "cu": 0.0005226388888888889,
+   "datasetId": "DRxvprR9fg3e2VFef",
+   "ok": 3,
+   "tokens_out": 2996,
+   "elapsed_ms": 2662,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 2662,
+    "robots_ms": [
+     35,
+     30,
+     0
+    ],
+    "fetch_ms": [
+     18,
+     802,
+     1307
+    ],
+    "fetch_kb": [
+     1223,
+     2040,
+     1009
+    ],
+    "uraikan_ms": [
+     776,
+     1289,
+     458
+    ],
+    "antre_ms": [
+     0,
+     0,
+     0
+    ],
+    "tutup_ms": 2
+   },
+   "usd": 0.00016664071586893666,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.00010452777777777778,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.319729775190354e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.0000013809651136398317,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 9,
+   "diminta": 3,
+   "runId": "8mgCJmIwvczGZA6FP",
+   "status": "SUCCEEDED",
+   "durasi_s": 4.139,
+   "mem_max_mb": 306,
+   "cu": 0.0005748611111111111,
+   "datasetId": "CkffDnmugB5v1XXs0",
+   "ok": 3,
+   "tokens_out": 2999,
+   "elapsed_ms": 2980,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 2980,
+    "robots_ms": [
+     49,
+     50,
+     50
+    ],
+    "fetch_ms": [
+     36,
+     661,
+     1763
+    ],
+    "fetch_kb": [
+     1315,
+     1969,
+     2039
+    ],
+    "uraikan_ms": [
+     625,
+     1096,
+     1095
+    ],
+    "antre_ms": [
+     0,
+     0,
+     0
+    ],
+    "tutup_ms": 11
+   },
+   "usd": 0.00017743701398207083,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.00011497222222222221,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.336493581533432e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.0000017311424016952516,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 10,
+   "diminta": 3,
+   "runId": "iEDrRrXVum46OaIFJ",
+   "status": "SUCCEEDED",
+   "durasi_s": 5.237,
+   "mem_max_mb": 374,
+   "cu": 0.0007273611111111111,
+   "datasetId": "7QpNTtSaAupyHWo96",
+   "ok": 3,
+   "tokens_out": 2998,
+   "elapsed_ms": 3944,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 3944,
+    "robots_ms": [
+     39,
+     50,
+     43
+    ],
+    "fetch_ms": [
+     23,
+     1093,
+     2573
+    ],
+    "fetch_kb": [
+     1448,
+     2040,
+     2042
+    ],
+    "uraikan_ms": [
+     1026,
+     1475,
+     1249
+    ],
+    "antre_ms": [
+     0,
+     0,
+     0
+    ],
+    "tutup_ms": 11
+   },
+   "usd": 0.0002082640944702758,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.00014547222222222224,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.230322808027268e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.000002068839967250824,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 11,
+   "diminta": 3,
+   "runId": "gH4y7KExqH4cH8qkN",
+   "status": "SUCCEEDED",
+   "durasi_s": 3.603,
+   "mem_max_mb": 213,
+   "cu": 0.0005004166666666667,
+   "datasetId": "mgWaxeglkn5MNkTFh",
+   "ok": 3,
+   "tokens_out": 2989,
+   "elapsed_ms": 2308,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 2307,
+    "robots_ms": [
+     62,
+     40,
+     0
+    ],
+    "fetch_ms": [
+     16,
+     1153,
+     558
+    ],
+    "fetch_kb": [
+     1223,
+     1009,
+     1315
+    ],
+    "uraikan_ms": [
+     1131,
+     542,
+     478
+    ],
+    "antre_ms": [
+     0,
+     0,
+     0
+    ],
+    "tutup_ms": 3
+   },
+   "usd": 0.00016210313916703066,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.00010008333333333334,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.729511708021164e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.0000012468546628952028,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 12,
+   "diminta": 3,
+   "runId": "K3MNki2JnlAEokTjS",
+   "status": "SUCCEEDED",
+   "durasi_s": 4.552,
+   "mem_max_mb": 292,
+   "cu": 0.0006322222222222222,
+   "datasetId": "JzkYE4HWDUTrwgaAH",
+   "ok": 3,
+   "tokens_out": 2983,
+   "elapsed_ms": 3481,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 3481,
+    "robots_ms": [
+     38,
+     33,
+     0
+    ],
+    "fetch_ms": [
+     22,
+     1141,
+     1173
+    ],
+    "fetch_kb": [
+     1969,
+     2039,
+     1448
+    ],
+    "uraikan_ms": [
+     1112,
+     1155,
+     1070
+    ],
+    "antre_ms": [
+     0,
+     0,
+     0
+    ],
+    "tutup_ms": 4
+   },
+   "usd": 0.00018855170146789816,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.00012644444444444443,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.471535354852676e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.000001360103487968445,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 13,
+   "diminta": 3,
+   "runId": "1ZGQo2jd89FEVIUCC",
+   "status": "SUCCEEDED",
+   "durasi_s": 4.819,
+   "mem_max_mb": 297,
+   "cu": 0.0006693055555555556,
+   "datasetId": "UA4D26MPSsWNa4Nhb",
+   "ok": 3,
+   "tokens_out": 2995,
+   "elapsed_ms": 3382,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 3382,
+    "robots_ms": [
+     103,
+     102,
+     116
+    ],
+    "fetch_ms": [
+     55,
+     946,
+     2153
+    ],
+    "fetch_kb": [
+     1223,
+     2040,
+     2042
+    ],
+    "uraikan_ms": [
+     880,
+     1206,
+     1035
+    ],
+    "antre_ms": [
+     0,
+     0,
+     0
+    ],
+    "tutup_ms": 3
+   },
+   "usd": 0.00019658448458380172,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.00013386111111111113,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.774680852890015e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.000001945905387401581,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 14,
+   "diminta": 3,
+   "runId": "yW0GRnC03hWrKlZAR",
+   "status": "SUCCEEDED",
+   "durasi_s": 4.971,
+   "mem_max_mb": 250,
+   "cu": 0.0006904166666666667,
+   "datasetId": "GedGs9sInC8hRimhu",
+   "ok": 3,
+   "tokens_out": 2998,
+   "elapsed_ms": 3301,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 3301,
+    "robots_ms": [
+     77,
+     66,
+     70
+    ],
+    "fetch_ms": [
+     47,
+     955,
+     1801
+    ],
+    "fetch_kb": [
+     1009,
+     1315,
+     1969
+    ],
+    "uraikan_ms": [
+     897,
+     845,
+     1365
+    ],
+    "antre_ms": [
+     0,
+     0,
+     0
+    ],
+    "tutup_ms": 2
+   },
+   "usd": 0.0002004325945278009,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.00013808333333333335,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.436610758304596e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.000001605600118637085,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 15,
+   "diminta": 3,
+   "runId": "YbQeu4SArMpLDheoF",
+   "status": "SUCCEEDED",
+   "durasi_s": 4.84,
+   "mem_max_mb": 276,
+   "cu": 0.0006722222222222223,
+   "datasetId": "NM8H6vDhby2YauA7I",
+   "ok": 3,
+   "tokens_out": 2980,
+   "elapsed_ms": 3604,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 3603,
+    "robots_ms": [
+     36,
+     31,
+     0
+    ],
+    "fetch_ms": [
+     23,
+     1102,
+     1345
+    ],
+    "fetch_kb": [
+     1448,
+     2039,
+     2042
+    ],
+    "uraikan_ms": [
+     1068,
+     1318,
+     1072
+    ],
+    "antre_ms": [
+     0,
+     0,
+     0
+    ],
+    "tutup_ms": 1
+   },
+   "usd": 0.000055210414462619364,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.00013444444444444447,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.505528628826142e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.0000019291415810585023,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 16,
+   "diminta": 3,
+   "runId": "BEuGZnJWXqDHDRsuS",
+   "status": "SUCCEEDED",
+   "durasi_s": 5.241,
+   "mem_max_mb": 223,
+   "cu": 0.0007279166666666666,
+   "datasetId": "aAtp4gmcDjNmJMbXA",
+   "ok": 3,
+   "tokens_out": 2996,
+   "elapsed_ms": 3897,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 3897,
+    "robots_ms": [
+     64,
+     44,
+     0
+    ],
+    "fetch_ms": [
+     30,
+     1312,
+     1958
+    ],
+    "fetch_kb": [
+     1223,
+     2040,
+     1009
+    ],
+    "uraikan_ms": [
+     1275,
+     1929,
+     500
+    ],
+    "antre_ms": [
+     0,
+     0,
+     0
+    ],
+    "tutup_ms": 2
+   },
+   "usd": 0.0002030532008012136,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.00014558333333333334,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.321126759052277e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.0000013779848814010621,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 17,
+   "diminta": 3,
+   "runId": "2HYNRu1F8GHBKAcAp",
+   "status": "SUCCEEDED",
+   "durasi_s": 4.71,
+   "mem_max_mb": 368,
+   "cu": 0.0006541666666666667,
+   "datasetId": "eNci17zcY74D7zqxU",
+   "ok": 3,
+   "tokens_out": 2999,
+   "elapsed_ms": 2801,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 2801,
+    "robots_ms": [
+     44,
+     39,
+     38
+    ],
+    "fetch_ms": [
+     21,
+     613,
+     1612
+    ],
+    "fetch_kb": [
+     1315,
+     1969,
+     2039
+    ],
+    "uraikan_ms": [
+     578,
+     990,
+     1079
+    ],
+    "antre_ms": [
+     0,
+     0,
+     0
+    ],
+    "tutup_ms": 11
+   },
+   "usd": 0.00019360806924601399,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.00013083333333333336,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.334630936384202e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.000002041272819042206,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 18,
+   "diminta": 3,
+   "runId": "ljhRfizDQdFel9m9T",
+   "status": "SUCCEEDED",
+   "durasi_s": 4.577,
+   "mem_max_mb": 288,
+   "cu": 0.0006356944444444445,
+   "datasetId": "a8Rq1oZmGAGiWkpAp",
+   "ok": 3,
+   "tokens_out": 2998,
+   "elapsed_ms": 3361,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 3361,
+    "robots_ms": [
+     69,
+     63,
+     69
+    ],
+    "fetch_ms": [
+     21,
+     915,
+     2124
+    ],
+    "fetch_kb": [
+     1448,
+     2040,
+     2042
+    ],
+    "uraikan_ms": [
+     890,
+     1196,
+     1109
+    ],
+    "antre_ms": [
+     0,
+     0,
+     0
+    ],
+    "tutup_ms": 2
+   },
+   "usd": 0.00018993015577726898,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.0001271388888888889,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.198192179203034e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.0000020714476704597476,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  },
+  {
+   "skenario": "berat3",
+   "i": 19,
+   "diminta": 3,
+   "runId": "PvXYphxJ1yaMopuBw",
+   "status": "SUCCEEDED",
+   "durasi_s": 3.203,
+   "mem_max_mb": 210,
+   "cu": 0.0004448611111111111,
+   "datasetId": "Wmxfisng45P5S6jXe",
+   "ok": 3,
+   "tokens_out": 2989,
+   "elapsed_ms": 2089,
+   "stopped": "completed",
+   "fase": {
+    "total_ms": 2089,
+    "robots_ms": [
+     34,
+     28,
+     0
+    ],
+    "fetch_ms": [
+     18,
+     848,
+     715
+    ],
+    "fetch_kb": [
+     1009,
+     1223,
+     1315
+    ],
+    "uraikan_ms": [
+     820,
+     700,
+     433
+    ],
+    "antre_ms": [
+     0,
+     0,
+     0
+    ],
+    "tutup_ms": 2
+   },
+   "usd": 0.00015086057187451256,
+   "usd_rincian": {
+    "ACTOR_COMPUTE_UNITS": 0.00008897222222222222,
+    "DATASET_READS": 0,
+    "DATASET_WRITES": 0.000005,
+    "KEY_VALUE_STORE_READS": 0.000005,
+    "KEY_VALUE_STORE_WRITES": 0.00005,
+    "KEY_VALUE_STORE_LISTS": 0,
+    "REQUEST_QUEUE_READS": 0,
+    "REQUEST_QUEUE_WRITES": 0,
+    "DATA_TRANSFER_INTERNAL_GBYTES": 7.720664143562317e-7,
+    "DATA_TRANSFER_EXTERNAL_GBYTES": 0.0000011162832379341127,
+    "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+    "PROXY_SERPS": 0,
+    "PROXY_UNBLOCKER_UNITS": 0
+   }
+  }
+ ]
+}
