@@ -21,12 +21,18 @@
     "biaya:ukur": "node bench/harness/ukur-biaya.mjs",
     "biaya:rinci": "node bench/harness/rinci-biaya.mjs",
     "halaman:periksa": "npm run build && node bench/harness/periksa-halaman.mjs",
-    "ketahanan": "npm run build && node --expose-gc bench/harness/ketahanan.mjs"
+    "ketahanan": "npm run build && node --expose-gc bench/harness/ketahanan.mjs",
+    "paket:siapkan": "npm run build && node scripts/siapkan-paket.mjs",
+    "paket:periksa": "npm run paket:siapkan && npm pack -w sumbercap --dry-run"
   },
   "devDependencies": {
     "@types/node": "24.19.4",
     "@types/turndown": "5.0.6",
     "typescript": "6.0.3",
     "vitest": "5.1.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sumbercap/sumbercap.git"
   }
 }

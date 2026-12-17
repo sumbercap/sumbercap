@@ -1,11 +1,28 @@
 {
   "name": "sumbercap",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Riset web untuk AI agent: cari, baca, bersihkan, susun, dengan sumber. / Web research for AI agents.",
+  "keywords": [
+    "mcp",
+    "ai-agent",
+    "web-research",
+    "n8n",
+    "make",
+    "apify"
+  ],
   "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sumbercap/sumbercap.git",
+    "directory": "packages/sumbercap"
+  },
+  "homepage": "https://github.com/sumbercap/sumbercap#readme",
+  "bugs": {
+    "url": "https://github.com/sumbercap/sumbercap/issues"
+  },
   "type": "module",
   "bin": {
-    "sumbercap": "./dist/cli/main.js"
+    "sumbercap": "dist/cli/main.js"
   },
   "exports": {
     ".": {
@@ -20,8 +37,7 @@
     "node": ">=22.12"
   },
   "publishConfig": {
-    "access": "public",
-    "provenance": true
+    "access": "public"
   },
   "dependencies": {
     "@modelcontextprotocol/node": "2.1.2",

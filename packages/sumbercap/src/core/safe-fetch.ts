@@ -6,8 +6,9 @@ import type { Transform } from "node:stream";
 import { Agent, request, type Dispatcher } from "undici";
 import ipaddr from "ipaddr.js";
 import { ResearchError } from "./errors.js";
+import { REPO_URL, VERSION } from "./version.js";
 
-export const DEFAULT_USER_AGENT = "SumberCap/0.0.0 (+https://github.com/Steven-Tampubolon/sumbercap)";
+export const DEFAULT_USER_AGENT = `SumberCap/${VERSION} (+${REPO_URL})`;
 
 export class FetchError extends ResearchError {
   readonly httpStatus: number | undefined;

@@ -7,3 +7,4 @@ dist/
 storage/
 .vitest-cache/
 bench/corpus/snapshot/
+packages/sumbercap/LICENSE

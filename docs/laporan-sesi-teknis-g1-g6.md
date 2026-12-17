@@ -2,7 +2,7 @@
 
 **Tanggal:** 13 Desember 2026
 **Penyusun:** Claude (technical architect, leader), untuk Steven (junior technical architect)
-**Repositori:** `Steven-Tampubolon/sumbercap` | **Actor Apify:** `steven_oktavian/sumbercap`
+**Repositori:** `sumbercap/sumbercap` (dipindah ke organisasi GitHub pada 13 Des 2026; sebelumnya `Steven-Tampubolon/sumbercap`) | **Actor Apify:** `steven_oktavian/sumbercap`
 **Ruang lingkup:** sesi teknis dan arsitektur. Keputusan bisnis tidak dibuka ulang.
 
 ---

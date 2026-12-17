@@ -1,6 +1,6 @@
 {
   "name": "sumbercap-apify-actor",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "private": true,
   "license": "Apache-2.0",
   "type": "module",
@@ -15,5 +15,14 @@
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
     "typecheck": "tsc -p tsconfig.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sumbercap/sumbercap.git",
+    "directory": "packages/apify-actor"
+  },
+  "homepage": "https://github.com/sumbercap/sumbercap#readme",
+  "bugs": {
+    "url": "https://github.com/sumbercap/sumbercap/issues"
   }
 }

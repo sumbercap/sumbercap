@@ -1,4 +1,5 @@
 import { ResearchError } from "../errors.js";
+import { VERSION } from "../version.js";
 import type { SearchHit, SearchOptions, SearchProvider } from "./types.js";
 
 interface SearxResponse {
@@ -21,7 +22,7 @@ export class SearxngProvider implements SearchProvider {
     let res: Response;
     try {
       res = await this.fetchImpl(`${this.base}/search?${params.toString()}`, {
-        headers: { accept: "application/json", "user-agent": "SumberCap/0.0.0" },
+        headers: { accept: "application/json", "user-agent": `SumberCap/${VERSION}` },
         signal: o.signal,
       });
     } catch (e) {
